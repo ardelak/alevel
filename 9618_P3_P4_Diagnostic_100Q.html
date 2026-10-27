@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<!--
+  CAMBRIDGE 9618 A LEVEL (PAPERS 3 & 4) — 100-QUESTION BASELINE DIAGNOSTIC TEST
+  Based on: lesson_template_en.html
+-->
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cambridge 9618 Papers 3 & 4 · 100-Question Baseline Diagnostic (Oct 26)</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,500&family=Karla:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17223B;--soft:#4B5670;--paper:#F3F1E7;--card:#fff;--amber:#B8791C;--deep:#8F5D12;--wash:#F1E1BE;--rule:#D8D1BC;--green:#3F7A56;--gw:#E1EEE6;--red:#9C3B2E;--rw:#F5E1DC;--sh:0 1px 2px rgba(23,34,59,.06),0 6px 20px rgba(23,34,59,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper) radial-gradient(circle at 1px 1px,rgba(23,34,59,.05) 1px,transparent 0) 0 0/22px 22px;color:var(--ink);font:16.5px/1.7 'Karla',sans-serif}
+h1,h2,h3{font-family:'Newsreader',serif;margin:0;line-height:1.2}p{margin:0 0 .9rem}
+.top{position:sticky;top:0;z-index:50;background:rgba(243,241,231,.97);border-bottom:1px solid var(--rule);padding:.55rem 1.2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem;box-shadow:0 2px 10px rgba(23,34,59,.05)}
+.top-title{font:italic 600 1.02rem 'Newsreader',serif;color:var(--ink)}
+.top-stats{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font:.78rem 'JetBrains Mono',monospace}
+.stat-pill{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:.25rem .7rem;color:var(--ink);font-weight:600}
+.stat-pill.correct-pill{background:var(--gw);border-color:#b9d8c5;color:var(--green)}
+.stat-pill.wrong-pill{background:var(--rw);border-color:#e3b6ac;color:var(--red)}
+.top-btn{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:.25rem .6rem;font:600 .72rem 'JetBrains Mono',monospace;color:var(--deep);cursor:pointer;transition:all .15s}
+.top-btn:hover{border-color:var(--amber);background:var(--wash)}
+.wrap{max-width:920px;margin:0 auto;padding:0 1.5rem 5rem}
+.hero{padding:2.5rem 0 1.5rem;text-align:center}.hero h1{font-size:2.7rem;font-style:italic;font-weight:500;margin-bottom:.4rem}.hero p{color:var(--soft)}
+.stamp{width:104px;height:104px;margin:0 auto 1.2rem;border:2px dashed var(--amber);border-radius:50%;display:grid;place-items:center;transform:rotate(-5deg);color:var(--deep);font:600 .72rem 'JetBrains Mono',monospace;text-align:center;line-height:1.25}
+.obj{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:1.2rem 1.4rem;margin:1rem 0;box-shadow:var(--sh)}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;margin:1.5rem 0 2.2rem}
+.grid a{padding:.55rem .45rem;text-align:center;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--rule);border-radius:6px;font-size:.76rem;font-weight:700;line-height:1.25;transition:all .15s}
+.grid a:hover{border-color:var(--amber);background:var(--wash)}.grid b{display:block;color:var(--deep);font:.68rem 'JetBrains Mono',monospace;margin-bottom:.15rem}
+.trail{position:relative;padding-left:2.6rem}.trail:before{content:"";position:absolute;left:1.05rem;top:.4rem;bottom:.4rem;width:2px;background:repeating-linear-gradient(var(--rule) 0 6px,transparent 6px 11px)}
+.wp{position:relative;margin-bottom:3.4rem}.num{position:absolute;left:-2.6rem;top:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:600 .85rem 'JetBrains Mono',monospace}
+.wp-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.wp h2{font-size:1.65rem;margin-bottom:.25rem}.wp h3,.obj h3{font-size:1.2rem;margin:1.2rem 0 .4rem}.sub{color:var(--soft);font-style:italic;margin-bottom:.8rem}
+.sec-badge{font:600 .75rem 'JetBrains Mono',monospace;background:var(--wash);color:var(--deep);border:1px solid #e2c98a;padding:.2rem .6rem;border-radius:999px}
+.note{border:1px solid var(--rule);border-radius:6px;padding:.8rem 1rem;margin:1rem 0;font-size:.94rem}.note b{display:block;font:600 .68rem 'JetBrains Mono',monospace;margin-bottom:.2rem}
+.tip{background:var(--wash);border-color:#e2c98a}.tip b{color:var(--deep)}.win{background:var(--gw);border-color:#b9d8c5}.win b{color:var(--green)}.watch{background:var(--rw);border-color:#e3b6ac}.watch b{color:var(--red)}
+.win-c{overflow:hidden;margin:1rem 0;border-radius:10px;background:#1e1e1e;box-shadow:var(--sh)}
+.hd{display:flex;align-items:center;padding:.45rem .75rem;background:#252526;border-bottom:1px solid #111}.hd span{color:#ccc;font:.72rem 'JetBrains Mono',monospace}
+.hd button{margin-left:auto;padding:.2rem .55rem;border:1px solid #555;border-radius:4px;background:0;color:#ddd;font:.68rem 'JetBrains Mono',monospace;cursor:pointer}
+.out{background:#111417}.out pre{color:#9fe0b4}
+pre{margin:0;padding:1rem 1.1rem;overflow-x:auto;color:#d4d4d4;font:.78rem/1.6 'JetBrains Mono',monospace;tab-size:4}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.9rem}th,td{padding:.55rem .65rem;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}th{color:var(--soft);font:600 .68rem 'JetBrains Mono',monospace;text-transform:uppercase}
+code{background:#e9e5da;padding:.1rem .3rem;border-radius:3px;font:.85em 'JetBrains Mono',monospace}
+pre code{background:none;padding:0;border-radius:0;font:inherit;color:inherit}
+.task{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--amber);border-radius:6px;padding:1rem 1.2rem;margin:1rem 0;box-shadow:var(--sh)}
+
+/* INTERACTIVE QUIZ & SPOILER STYLES */
+.quiz-q{margin-bottom:1.6rem;padding-bottom:1.25rem;border-bottom:1px dashed var(--rule)}
+.quiz-q:last-child{margin-bottom:.3rem;padding-bottom:0;border-bottom:none}
+.q-stem{font-weight:700;margin-bottom:.55rem;white-space:pre-wrap;font-size:1.01rem;color:var(--ink)}
+.quiz-opts button{display:block;width:100%;text-align:left;margin:.35rem 0;padding:.68rem .95rem;border:1px solid var(--rule);border-radius:6px;background:var(--card);cursor:pointer;transition:all .18s;font-family:'Karla',sans-serif;font-size:.97rem;color:var(--ink);line-height:1.45;white-space:pre-wrap}
+.quiz-opts button:hover{border-color:var(--amber);background:var(--wash)}
+.quiz-opts button.correct{background:var(--gw);border-color:var(--green);color:var(--green);font-weight:700}
+.quiz-opts button.wrong{background:var(--rw);border-color:var(--red);color:var(--red);text-decoration:line-through}
+.quiz-opts.answered button{pointer-events:none}
+.status-tag{display:inline-block;margin-left:.5rem;font:600 .72rem 'JetBrains Mono',monospace;padding:.1rem .45rem;border-radius:4px;vertical-align:middle}
+.status-tag.ok{background:var(--gw);color:var(--green)}
+.status-tag.bad{background:var(--rw);color:var(--red)}
+
+/* SPOILER DETAILS */
+details.spoiler{margin-top:.55rem;border:1px solid var(--rule);border-radius:6px;background:#FAF8F1;overflow:hidden}
+details.spoiler summary{padding:.48rem .85rem;font:600 .78rem 'JetBrains Mono',monospace;color:var(--deep);cursor:pointer;user-select:none;list-style:none;display:flex;align-items:center;justify-content:space-between}
+details.spoiler summary::-webkit-details-marker{display:none}
+details.spoiler summary::after{content:"▼ Show";font-size:.68rem;color:var(--soft)}
+details.spoiler[open] summary{border-bottom:1px solid var(--rule);background:var(--wash)}
+details.spoiler[open] summary::after{content:"▲ Hide"}
+.spoiler-body{padding:.75rem .95rem;font-size:.93rem;color:var(--ink);line-height:1.6;background:var(--card)}
+
+/* FINAL DIAGNOSTIC DASHBOARD */
+.quiz-score{font-size:1.3rem;font-weight:700;color:var(--ink);text-align:center;margin:1.2rem 0;padding:1.3rem;background:var(--wash);border-radius:8px;border:2px dashed var(--amber)}
+.badge-mastered{background:var(--gw);color:var(--green);padding:.18rem .55rem;border-radius:999px;font:600 .72rem 'JetBrains Mono',monospace}
+.badge-review{background:var(--wash);color:var(--deep);padding:.18rem .55rem;border-radius:999px;font:600 .72rem 'JetBrains Mono',monospace}
+.badge-gap{background:var(--rw);color:var(--red);padding:.18rem .55rem;border-radius:999px;font:600 .72rem 'JetBrains Mono',monospace}
+.badge-pending{background:#e9e5da;color:var(--soft);padding:.18rem .55rem;border-radius:999px;font:600 .72rem 'JetBrains Mono',monospace}
+
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.top{position:static}.hero h1{font-size:2.1rem}.trail{padding-left:2.1rem}.num{left:-2.1rem;width:1.8rem;height:1.8rem}}
+</style></head><body>
+
+<div class="top">
+  <div class="top-title">Cambridge 9618 (Papers 3 &amp; 4) · Session 1 Diagnostic (Oct 26)</div>
+  <div class="top-stats">
+    <span class="stat-pill correct-pill">✓ Correct: <span id="top-correct">0</span> / 100</span>
+    <span class="stat-pill wrong-pill">✗ Wrong: <span id="top-wrong">0</span></span>
+    <span class="stat-pill">Answered: <span id="top-answered">0</span> / 100 (<span id="top-pct">0</span>%)</span>
+    <button class="top-btn" onclick="toggleAllSpoilers(true)">Open All Spoilers</button>
+    <button class="top-btn" onclick="toggleAllSpoilers(false)">Close All Spoilers</button>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- HEADER -->
+<header class="hero">
+  <div class="stamp">9618 A2<br>100-Q TEST<br>OCT 26</div>
+  <h1>A Level Baseline Diagnostic Test</h1>
+  <p>Target: Cambridge 9618 Papers 3 &amp; 4 (Summer 2027) · 100 Multiple-Choice Questions</p>
+</header>
+
+<!-- INTRO BLOCK -->
+<section class="obj">
+  <h2>How to use this diagnostic assessment</h2>
+  <p>Welcome to our first A2 preparation session (<b>October 26, 2026</b>)! This comprehensive <b>100-question diagnostic test</b> maps your current knowledge across the <b>AS-to-A2 Bridge</b> and every syllabus section of <b>Paper 3 (Advanced Theory, Sections 13–20)</b> and <b>Paper 4 (Practical Programming in Python, Sections 19–20)</b>.</p>
+  <ul>
+    <li><b>Immediate Feedback:</b> Click any option (A, B, C, or D) to check your answer immediately. Correct answers turn <span style="color:var(--green);font-weight:700">green</span>; incorrect selections turn <span style="color:var(--red);font-weight:700">red</span> and highlight the correct option.</li>
+    <li><b>Explanation Under Spoiler:</b> Directly below every question, click the <code>💡 Mark-Scheme Explanation (Spoiler)</code> bar to reveal the full Cambridge 9618 mark-scheme reasoning and step-by-step working.</li>
+    <li><b>Live Diagnostic Analytics:</b> Your live score updates in the sticky top bar and in the <b>Diagnostic Mastery Matrix</b> at the bottom of the page, automatically identifying which modules you have already mastered and which need targeted tutoring.</li>
+  </ul>
+  <div class="note watch"><b>EXAM RULES REMINDER</b>Calculators are strictly forbidden in Paper 3. In Paper 4 (Python), never use <code>break</code> statements to exit search loops early, and always specify explicit lower and upper bounds in pseudocode array declarations.</div>
+</section>
+
+<!-- NAVIGATION GRID: filled in automatically by the template script -->
+<div class="grid" id="grid"></div>
+
+<div class="trail">
+
+<!-- ═══════ SECTION 1: AS-to-A2 BRIDGE ═══════ -->
+<section class="wp" data-t="AS-to-A2 Bridge">
+<div class="wp-head">
+  <h2>AS-to-A2 Bridge Foundations (Q1–Q10)</h2>
+  <span class="sec-badge" id="sec-badge-0">Score: 0 / 10</span>
+</div>
+<p class="sub">Abstraction, array bounds, condition-controlled loops without BREAK, BYVAL/BYREF, call stack, and binary search.</p>
+
+<script type="text/x-c" data-f="binary_search_bridge.py"># Condition-controlled Binary Search without 'break' (Paper 4 Standard)
+def BinarySearch(MedCodes, SearchItem):
+    Low = 0
+    High = len(MedCodes) - 1
+    Found = False
+    Index = -1
+    while Low <= High and not Found:
+        Mid = (Low + High) // 2
+        if MedCodes[Mid] == SearchItem:
+            Found = True
+            Index = Mid
+        elif MedCodes[Mid] < SearchItem:
+            Low = Mid + 1
+        else:
+            High = Mid - 1
+    return Index</script>
+
+<div class="task" id="sec-container-0"></div>
+</section>
+
+<!-- ═══════ SECTION 2: DATA TYPES & FILE ORGANISATION ═══════ -->
+<section class="wp" data-t="13. Data Types & Files">
+<div class="wp-head">
+  <h2>Section 13.1 &amp; 13.2: User-Defined Types &amp; File Organisation (Q11–Q20)</h2>
+  <span class="sec-badge" id="sec-badge-1">Score: 0 / 10</span>
+</div>
+<p class="sub">Non-composite (Enumerated, Pointer) vs. Composite (Record, Set, Class) types, Serial/Sequential/Random files, and Hashing.</p>
+
+<script type="text/x-c" data-f="user_defined_types.psu">// Cambridge 9618 Pseudocode: Enumerated, Pointer, Record & Random File Access
+TYPE TDepartment = (Cardiology, Neurology, Oncology, Pharmacy)
+TYPE TDeptPointer = ^TDepartment
+
+TYPE TPatientRecord
+    DECLARE PatientID : INTEGER
+    DECLARE Surname : STRING
+    DECLARE Dept : TDepartment
+ENDTYPE
+
+OPENFILE "Patients.dat" FOR RANDOM
+SEEK "Patients.dat", HashAddress
+PUTRECORD "Patients.dat", NewPatient
+CLOSEFILE "Patients.dat"</script>
+
+<div class="task" id="sec-container-1"></div>
+</section>
+
+<!-- ═══════ SECTION 3: FLOATING-POINT BINARY ═══════ -->
+<section class="wp" data-t="13. Floating-Point">
+<div class="wp-head">
+  <h2>Section 13.3: Floating-Point Representation (Q21–Q30)</h2>
+  <span class="sec-badge" id="sec-badge-2">Score: 0 / 10</span>
+</div>
+<p class="sub">Two's complement mantissa &amp; exponent conversions, normalisation, overflow, underflow, and binary rounding errors.</p>
+
+<div class="note tip"><b>FLOATING-POINT NORMALISATION RULE</b>In two's complement floating-point representation, a normalised number ALWAYS has opposite first two bits in the mantissa: <code>0.1...</code> for positive numbers and <code>1.0...</code> for negative numbers. Shifting the mantissa left by <code>k</code> bits requires subtracting <code>k</code> from the exponent.</div>
+
+<div class="task" id="sec-container-2"></div>
+</section>
+
+<!-- ═══════ SECTION 4: COMMUNICATIONS & TCP/IP ═══════ -->
+<section class="wp" data-t="14. Communications">
+<div class="wp-head">
+  <h2>Section 14: Communication &amp; Internet Technologies (Q31–Q40)</h2>
+  <span class="sec-badge" id="sec-badge-3">Score: 0 / 10</span>
+</div>
+<p class="sub">TCP/IP 4-layer stack, HTTP/FTP/SMTP/POP3/IMAP, BitTorrent P2P, and Circuit vs. Packet Switching.</p>
+
+<div class="note win"><b>REMEMBER THE 4 TCP/IP LAYERS</b>From top to bottom: <b>Application</b> (HTTP, FTP, SMTP, POP3, IMAP, BitTorrent) &rarr; <b>Transport</b> (TCP packet segmentation, port numbers, sequence numbers, ACKs) &rarr; <b>Internet</b> (IP addressing &amp; packet routing) &rarr; <b>Link / Network Access</b> (MAC, Ethernet, Wi-Fi).</div>
+
+<div class="task" id="sec-container-3"></div>
+</section>
+
+<!-- ═══════ SECTION 5: HARDWARE, PARALLELISM & VMs ═══════ -->
+<section class="wp" data-t="15. Hardware & VMs">
+<div class="wp-head">
+  <h2>Section 15.1: Processors, Parallel Processing &amp; Virtual Machines (Q41–Q50)</h2>
+  <span class="sec-badge" id="sec-badge-4">Score: 0 / 10</span>
+</div>
+<p class="sub">RISC vs. CISC, 5-stage instruction pipelining, data/branch hazards, Flynn's Taxonomy (SISD, SIMD, MISD, MIMD), and VMs.</p>
+
+<div class="task" id="sec-container-4"></div>
+</section>
+
+<!-- ═══════ SECTION 6: LOGIC CIRCUITS, FLIP-FLOPS & K-MAPS ═══════ -->
+<section class="wp" data-t="15. Logic & K-Maps">
+<div class="wp-head">
+  <h2>Section 15.2: Boolean Algebra, Adders, Flip-Flops &amp; K-Maps (Q51–Q60)</h2>
+  <span class="sec-badge" id="sec-badge-5">Score: 0 / 10</span>
+</div>
+<p class="sub">Half/Full Adders, SR &amp; JK Flip-Flops, De Morgan's Laws, Boolean identities, and Gray-code Karnaugh Map simplification.</p>
+
+<div class="note watch"><b>WATCH OUT: K-MAP GRAY CODE ORDERING</b>Always label 2-variable K-Map axes in Gray code order (<code>00, 01, 11, 10</code>) so only 1 bit changes between adjacent cells. Group <code>1</code>s in largest possible powers of 2 (<code>1, 2, 4, 8</code>), wrapping around edges and corners.</div>
+
+<div class="task" id="sec-container-5"></div>
+</section>
+
+<!-- ═══════ SECTION 7: OS & TRANSLATION SOFTWARE ═══════ -->
+<section class="wp" data-t="16. OS & Translation">
+<div class="wp-head">
+  <h2>Section 16: System Software, OS &amp; Translation (Q61–Q70)</h2>
+  <span class="sec-badge" id="sec-badge-6">Score: 0 / 10</span>
+</div>
+<p class="sub">Process states, OS scheduling (RR, SJF, FCFS, SRT), Paging/Segmentation/Virtual Memory, Compilation, BNF &amp; RPN.</p>
+
+<div class="task" id="sec-container-6"></div>
+</section>
+
+<!-- ═══════ SECTION 8: SECURITY & ARTIFICIAL INTELLIGENCE ═══════ -->
+<section class="wp" data-t="17-18. Security & AI">
+<div class="wp-head">
+  <h2>Sections 17 &amp; 18: Encryption, Security &amp; Artificial Intelligence (Q71–Q80)</h2>
+  <span class="sec-badge" id="sec-badge-7">Score: 0 / 10</span>
+</div>
+<p class="sub">Symmetric/Asymmetric encryption, Quantum Cryptography, SSL/TLS, Digital Signatures, Dijkstra's/A* pathfinding, ML &amp; Neural Networks.</p>
+
+<div class="task" id="sec-container-7"></div>
+</section>
+
+<!-- ═══════ SECTION 9: ADTs, BIG O & RECURSION ═══════ -->
+<section class="wp" data-t="19. ADTs & Recursion">
+<div class="wp-head">
+  <h2>Section 19: Abstract Data Types, Big O &amp; Recursion (Q81–Q90)</h2>
+  <span class="sec-badge" id="sec-badge-8">Score: 0 / 10</span>
+</div>
+<p class="sub">Big O complexity, Insertion Sort, Stacks, Circular Queues, Linked Lists, Binary Search Trees, and Recursive unwinding.</p>
+
+<script type="text/x-c" data-f="linked_list_traversal.py"># Array-based Linked List Traversal in Python (Paper 4 Standard)
+class Node:
+    def __init__(self, DataValue, NextNodeIndex):
+        self.Data = DataValue
+        self.NextNode = NextNodeIndex
+
+def OutputNodes(LinkedList, StartPointer):
+    CurrentPointer = StartPointer
+    while CurrentPointer != -1:
+        print(LinkedList[CurrentPointer].Data)
+        CurrentPointer = LinkedList[CurrentPointer].NextNode</script>
+
+<div class="task" id="sec-container-8"></div>
+</section>
+
+<!-- ═══════ SECTION 10: OOP, PARADIGMS & PAPER 4 PRACTICAL ═══════ -->
+<section class="wp" data-t="20. OOP & Paradigms">
+<div class="wp-head">
+  <h2>Section 20: Programming Paradigms, OOP &amp; Paper 4 Practical (Q91–Q100)</h2>
+  <span class="sec-badge" id="sec-badge-9">Score: 0 / 10</span>
+</div>
+<p class="sub">Low-level addressing modes, Declarative Prolog rules, Python OOP (Encapsulation, Inheritance, Polymorphism, Containment) &amp; Exception Handling.</p>
+
+<script type="text/x-c" data-f="oop_paper4_template.py"># Cambridge 9618 Paper 4 Python OOP & Exception Handling Pattern
+class Prescription:
+    def __init__(self, MedName, DosageMg):
+        self.__MedicationName = MedName   # Private string attribute
+        self.__DosageMg = DosageMg        # Private integer attribute
+
+    def GetMedicationName(self):
+        return self.__MedicationName
+
+    def SetDosageMg(self, NewDosage):
+        if 1 <= NewDosage <= 1000:
+            self.__DosageMg = NewDosage
+            return True
+        return False</script>
+
+<div class="task" id="sec-container-9"></div>
+</section>
+
+<!-- ═══════ DIAGNOSTIC SUMMARY DASHBOARD ═══════ -->
+<section class="wp" data-t="Diagnostic Report">
+<h2>Live Diagnostic Summary &amp; Mastery Breakdown</h2>
+<p class="sub"></p>
+
+<div class="quiz-score">
+  🎯 Overall Diagnostic Score: <span id="final-score">0</span> / 100
+  <div style="font-size:.95rem;font-weight:400;color:var(--soft);margin-top:.3rem">
+    Answered: <span id="final-answered">0</span> / 100 &nbsp;·&nbsp; Accuracy on Answered: <span id="final-accuracy">0</span>% &nbsp;·&nbsp; Estimated Baseline Band: <b id="final-grade" style="color:var(--deep)">In Progress</b>
+  </div>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Module</th>
+      <th>Syllabus Section</th>
+      <th>Score</th>
+      <th>Diagnostic Status &amp; Tutoring Priority</th>
+    </tr>
+  </thead>
+  <tbody id="summary-table-body"></tbody>
+</table>
+
+<div class="note win"><b>NEXT STEP AFTER DIAGNOSTIC</b>Any module scoring below <b>8 / 10</b> is flagged for targeted concept rebuilding and past-paper drills in our upcoming weekly lessons.</div>
+</section>
+
+</div>
+
+<section style="text-align:center;color:var(--soft)"><h2 style="font-style:italic">Session 1 Complete</h2><p>Save or print your diagnostic summary table at the end of the session so we can log your baseline score in the October Monthly Progress Report.</p></section>
+</main>
+
+<!-- QUIZ ENGINE SCRIPT -->
+<script>
+const sectionMeta = [
+  { id: 0, code: "Bridge (AS -> A2)", name: "Abstraction, Bounds, Loops without BREAK, BYVAL/BYREF, Call Stack & Binary Search" },
+  { id: 1, code: "Section 13.1–13.2", name: "User-Defined Data Types (Enumerated, Pointer, Record, Set) & File Organisation / Hashing" },
+  { id: 2, code: "Section 13.3", name: "Floating-Point Binary Representation, Normalisation, Overflow/Underflow & Rounding" },
+  { id: 3, code: "Section 14", name: "Communication & Internet Technologies (TCP/IP, Protocols, BitTorrent, Switching)" },
+  { id: 4, code: "Section 15.1", name: "Processors (RISC/CISC, Pipelining, Hazards), Parallel Processing (Flynn) & VMs" },
+  { id: 5, code: "Section 15.2", name: "Boolean Algebra, De Morgan's Laws, Half/Full Adders, Flip-Flops & Karnaugh Maps" },
+  { id: 6, code: "Section 16", name: "Operating Systems (Scheduling, Paging, Segmentation, Thrashing) & Translation (BNF, RPN)" },
+  { id: 7, code: "Sections 17 & 18", name: "Encryption, Quantum Crypto, SSL/TLS, Digital Signatures & AI (Dijkstra/A*, ML, ANNs)" },
+  { id: 8, code: "Section 19", name: "Computational Thinking, Big O Complexity, Sorting, ADTs (Stack, Queue, LL, BST) & Recursion" },
+  { id: 9, code: "Section 20 (P3/P4)", name: "Addressing Modes, Declarative Prolog, Python OOP & File/Exception Handling" }
+];
+
+const qData = [
+  {
+    "sec": 0,
+    "q": "1. When designing a hospital pharmacy management system, a developer decides to represent a patient using only their PatientID, FullName, and Allergies while ignoring their eye colour and favourite food. Which computational thinking skill is being applied?",
+    "opts": [
+      "Decomposition",
+      "Abstraction",
+      "Stepwise refinement",
+      "Pattern recognition"
+    ],
+    "ans": 1,
+    "exp": "<b>Abstraction</b> filters out unnecessary details (eye colour, favourite food) and retains only the information essential to solving the problem (PatientID, FullName, Allergies). Decomposition, by contrast, breaks a complex problem down into smaller sub-problems."
+  },
+  {
+    "sec": 0,
+    "q": "2. Which statement accurately distinguishes an algorithm from a computer program according to Cambridge 9618 mark schemes?",
+    "opts": [
+      "An algorithm can only be written in Python, whereas a program is written in pseudocode.",
+      "An algorithm is a language-independent sequence of defined steps to solve a problem, whereas a program is the implementation of an algorithm in a specific programming language.",
+      "A program is always finite, whereas an algorithm must run in an infinite loop.",
+      "An algorithm requires a compiler to execute, whereas a program does not."
+    ],
+    "ans": 1,
+    "exp": "An <b>algorithm</b> is a conceptual, step-by-step design (expressed in pseudocode, flowcharts, or structured English) that is independent of any hardware or programming language. A <b>program</b> is the actual coded implementation of that algorithm in a formal language (such as Python) that can be translated and executed."
+  },
+  {
+    "sec": 0,
+    "q": "3. In Cambridge 9618 pseudocode, how many elements are stored in the 1D array declared as: DECLARE Scores : ARRAY[0:49] OF INTEGER ?",
+    "opts": [
+      "48 elements",
+      "49 elements",
+      "50 elements",
+      "51 elements"
+    ],
+    "ans": 2,
+    "exp": "The number of elements in a 1D array with lower bound <code>L</code> and upper bound <code>U</code> is <code>U - L + 1</code>. Here, <code>49 - 0 + 1 = 50</code> elements (indexed from 0 to 49 inclusive)."
+  },
+  {
+    "sec": 0,
+    "q": "4. Why should a condition-controlled WHILE loop with a Boolean flag (e.g., WHILE Index <= MaxIndex AND Found = FALSE) be used instead of a FOR loop containing a BREAK statement when writing a search algorithm in Cambridge exams?",
+    "opts": [
+      "FOR loops cannot access array elements in Python or pseudocode.",
+      "Cambridge 9618 structured programming standards require loops to have a single, explicit termination condition rather than jumping out mid-iteration with BREAK.",
+      "WHILE loops execute faster at the hardware level than FOR loops.",
+      "Boolean flags cannot be declared inside procedures."
+    ],
+    "ans": 1,
+    "exp": "Cambridge 9618 pseudocode does not include a <code>BREAK</code> keyword, and Paper 2/Paper 4 mark schemes explicitly reward compound loop conditions (such as <code>WHILE Low &lt;= High AND Found = FALSE</code>) that terminate cleanly once the target is found or the bounds are exhausted."
+  },
+  {
+    "sec": 0,
+    "q": "5. A procedure header is written as: PROCEDURE UpdateStock(BYVAL ItemCode : INTEGER, BYREF Quantity : INTEGER). What happens when UpdateStock(MyCode, MyQty) is called and the procedure modifies both parameters?",
+    "opts": [
+      "Both MyCode and MyQty are changed in the calling program.",
+      "MyCode is changed in the calling program, but MyQty remains unchanged.",
+      "MyCode remains unchanged in the calling program, whereas MyQty is updated because its memory address (reference) was passed.",
+      "Neither variable can be modified inside a procedure."
+    ],
+    "ans": 2,
+    "exp": "<code>BYVAL</code> (pass by value) passes a local copy of the value into the subroutine, so changes to <code>ItemCode</code> do not affect <code>MyCode</code>. <code>BYREF</code> (pass by reference) passes the memory address of <code>MyQty</code>, so any modification to <code>Quantity</code> directly updates the original variable."
+  },
+  {
+    "sec": 0,
+    "q": "6. What is the exact prerequisite for performing a Binary Search on a 1D array?",
+    "opts": [
+      "The array must contain only positive integers.",
+      "The array elements must be sorted in ascending or descending order.",
+      "The array must contain an even number of elements.",
+      "The array must be implemented as a dynamic linked list."
+    ],
+    "ans": 1,
+    "exp": "<b>Binary Search</b> relies on comparing the target value with the middle element and discarding half of the remaining search space on each iteration. This logic only works if the dataset is already <b>sorted</b>."
+  },
+  {
+    "sec": 0,
+    "q": "7. In an iterative Binary Search on an ascending array Data[0:99], if Data[Mid] < SearchItem, how must the boundary pointers Low and High be updated for the next iteration?",
+    "opts": [
+      "High = Mid - 1",
+      "Low = Mid + 1",
+      "Low = Mid",
+      "High = Mid + 1"
+    ],
+    "ans": 1,
+    "exp": "Because the array is sorted in ascending order and <code>Data[Mid]</code> is smaller than <code>SearchItem</code>, the target must lie in the upper half of the current range. Since index <code>Mid</code> has already been checked, <code>Low</code> is updated to <code>Mid + 1</code>."
+  },
+  {
+    "sec": 0,
+    "q": "8. When a subroutine is called during program execution, what information is stored inside the newly pushed stack frame on the Call Stack?",
+    "opts": [
+      "Only global variables and the source code comments.",
+      "The return address, parameters passed to the subroutine, and the subroutine's local variables.",
+      "The entire operating system kernel and virtual memory swap file.",
+      "Only the name of the subroutine in ASCII format."
+    ],
+    "ans": 1,
+    "exp": "Each <b>stack frame</b> on the Call Stack holds the <b>return address</b> (the value of the Program Counter to resume after the call), the <b>parameters</b>, and any <b>local variables</b> or saved register states for that specific invocation."
+  },
+  {
+    "sec": 0,
+    "q": "9. An online medical portal checks that an entered dosage is an integer between 5 and 500 inclusive, and also asks the user to type their email address twice to confirm it matches. Which combination of checks is being used?",
+    "opts": [
+      "Both are validation checks.",
+      "Both are verification checks.",
+      "Type & range check (validation) and double entry check (verification).",
+      "Visual check (validation) and parity check (verification)."
+    ],
+    "ans": 2,
+    "exp": "<b>Validation</b> ensures data is reasonable and conforms to defined rules (type check + range check: integer between 5 and 500). <b>Verification</b> ensures data entered matches the original source without transcription errors (double entry of the email address)."
+  },
+  {
+    "sec": 0,
+    "q": "10. What is the maximum number of comparisons required by Binary Search to determine that a target item is NOT present in a sorted array of 1,000 elements?",
+    "opts": [
+      "10 comparisons",
+      "100 comparisons",
+      "500 comparisons",
+      "1,000 comparisons"
+    ],
+    "ans": 0,
+    "exp": "Binary search halves the search space with each comparison. Since <code>2^10 = 1,024</code> (which is greater than 1,000), at most <b>10 comparisons</b> (<code>ceil(log2(1000)) = 10</code>) are needed in the worst case."
+  },
+  {
+    "sec": 1,
+    "q": "11. Which of the following pairs consists exclusively of NON-COMPOSITE user-defined data types in Cambridge 9618?",
+    "opts": [
+      "Record and Set",
+      "Enumerated and Pointer",
+      "Array and Class",
+      "String and Record"
+    ],
+    "ans": 1,
+    "exp": "In Syllabus 9618 Section 13.1, <b>non-composite</b> user-defined data types are those defined without referencing another data type collection: <b>Enumerated</b> types and <b>Pointer</b> types. <b>Composite</b> data types are built from other data types (Record, Set, Class/Object)."
+  },
+  {
+    "sec": 1,
+    "q": "12. Consider the pseudocode declarations:\nTYPE TDay = (Mon, Tue, Wed, Thu, Fri, Sat, Sun)\nDECLARE Today : TDay\nToday <- Wed\nWhat is the underlying ordinal value of Today, and why are enumerated types useful?",
+    "opts": [
+      "Ordinal value 2 (0-indexed); they make programs more readable/self-documenting and restrict variables to a valid finite list of values.",
+      "Ordinal value 'Wed'; they allow dynamic memory allocation on the heap.",
+      "Ordinal value 7; they encrypt string values automatically.",
+      "Enumerated types have no order and cannot be compared using < or >."
+    ],
+    "ans": 0,
+    "exp": "Enumerated types assign sequential integer ordinal values starting from 0 (<code>Mon=0, Tue=1, Wed=2</code>). They make source code self-documenting and allow the compiler to catch invalid assignments outside the defined identifier list."
+  },
+  {
+    "sec": 1,
+    "q": "13. In Cambridge 9618 pseudocode, how do you declare a pointer data type named TIntPointer that points to an INTEGER, and how do you dereference a pointer variable Ptr to access the integer value it points to?",
+    "opts": [
+      "TYPE TIntPointer = *INTEGER  and  &Ptr",
+      "TYPE TIntPointer = ^INTEGER  and  Ptr^",
+      "TYPE TIntPointer = @INTEGER  and  @Ptr",
+      "TYPE TIntPointer = POINTER TO INTEGER  and  *Ptr"
+    ],
+    "ans": 1,
+    "exp": "In Cambridge 9618 pseudocode:<br>• <code>TYPE TIntPointer = ^INTEGER</code> declares a pointer type to an integer.<br>• <code>Ptr^</code> dereferences the pointer (accesses the value at the memory address stored in <code>Ptr</code>).<br>• <code>^MyVar</code> obtains the memory address of <code>MyVar</code>."
+  },
+  {
+    "sec": 1,
+    "q": "14. What distinguishes a Set user-defined data type from a standard 1D Array?",
+    "opts": [
+      "A Set stores elements in reverse alphabetical order and allows duplicate values.",
+      "A Set is an unordered collection of distinct (unique) elements of a base type that supports mathematical set operations (union, intersection, difference).",
+      "A Set can hold fields of different data types like a Record.",
+      "A Set can only store floating-point numbers."
+    ],
+    "ans": 1,
+    "exp": "A <b>Set</b> is a composite data type representing a finite, unordered collection of <b>unique</b> values (no duplicates allowed) upon which set-theoretic operations (membership testing, union, intersection, difference) can be performed."
+  },
+  {
+    "sec": 1,
+    "q": "15. A company logs every customer support phone call to a file in the exact chronological order the calls arrive, appending new records to the end of the file without any sorting key. Which file organisation method is this?",
+    "opts": [
+      "Sequential file organisation",
+      "Random file organisation",
+      "Serial file organisation",
+      "Indexed sequential file organisation"
+    ],
+    "ans": 2,
+    "exp": "<b>Serial file organisation</b> stores records physically one after another in chronological order of arrival, with no sorting on a key field. It is ideal for transaction logs and temporary batch files."
+  },
+  {
+    "sec": 1,
+    "q": "16. In a Sequential file sorted by EmployeeID, how must the system locate a specific employee's record if no index is present?",
+    "opts": [
+      "Calculate the exact byte address using a hashing function.",
+      "Start at the beginning of the file and read records one by one (sequential access) until the matching EmployeeID is found or a larger EmployeeID is encountered.",
+      "Read the last record of the file first.",
+      "Use a binary tree pointer stored inside the CPU cache."
+    ],
+    "ans": 1,
+    "exp": "In a <b>Sequential file</b>, records are stored in physical order of a <b>key field</b> (e.g., <code>EmployeeID</code>). They are accessed sequentially from the start of the file until the target key is matched or exceeded."
+  },
+  {
+    "sec": 1,
+    "q": "17. How does Random file organisation achieve direct access to an individual record without reading preceding records?",
+    "opts": [
+      "By sorting all records alphabetically in RAM before saving.",
+      "By applying a hashing algorithm to the record's key field to calculate the physical disk/file address where the record is stored.",
+      "By storing each record in a separate text file.",
+      "By compressing the file using Run-Length Encoding."
+    ],
+    "ans": 1,
+    "exp": "<b>Random file organisation</b> uses a <b>hashing algorithm</b> on the record's primary key field to compute the exact record location (address/offset) in the file, enabling direct access in <code>O(1)</code> average time."
+  },
+  {
+    "sec": 1,
+    "q": "18. A random file uses the hash function: Address = Key MOD 100. Both Key = 1045 and Key = 2345 produce Address = 45. What is this phenomenon called, and what are the two standard ways to resolve it?",
+    "opts": [
+      "Deadlock; resolved by paging or segmentation.",
+      "A collision (synonym keys); resolved by open hashing (linear probing for the next free slot in the file) or closed hashing (placing the record in a separate overflow area with a pointer).",
+      "Underflow; resolved by normalising the mantissa.",
+      "Thrashing; resolved by adding more virtual memory."
+    ],
+    "ans": 1,
+    "exp": "When two different keys hash to the same address, a <b>collision</b> occurs. Standard Cambridge 9618 resolution methods are:<br>1. <b>Open hashing (linear probing):</b> search sequentially from the hashed address for the next available record slot.<br>2. <b>Closed hashing (overflow area):</b> store colliding records in a separate overflow file/area and link them via pointers."
+  },
+  {
+    "sec": 1,
+    "q": "19. Which sequence of Cambridge 9618 pseudocode statements correctly writes a record variable NewPatient to record locationAddress 25 in a random file named 'Patients.dat'?",
+    "opts": [
+      "OPENFILE \"Patients.dat\" FOR RANDOM\nSEEK \"Patients.dat\", 25\nPUTRECORD \"Patients.dat\", NewPatient\nCLOSEFILE \"Patients.dat\"",
+      "OPENFILE \"Patients.dat\" FOR WRITE\nWRITEFILE \"Patients.dat\", 25, NewPatient\nCLOSEFILE \"Patients.dat\"",
+      "OPENFILE \"Patients.dat\" FOR RANDOM\nGETRECORD \"Patients.dat\", 25\nCLOSEFILE \"Patients.dat\"",
+      "OPENFILE \"Patients.dat\" FOR APPEND\nSEEK 25\nPUTRECORD NewPatient"
+    ],
+    "ans": 0,
+    "exp": "For random file access in 9618 pseudocode:<br>1. <code>OPENFILE &lt;FileIdentifier&gt; FOR RANDOM</code><br>2. <code>SEEK &lt;FileIdentifier&gt;, &lt;Address&gt;</code> moves the file pointer to record <code>Address</code>.<br>3. <code>PUTRECORD &lt;FileIdentifier&gt;, &lt;Variable&gt;</code> writes the record (whereas <code>GETRECORD</code> reads a record)."
+  },
+  {
+    "sec": 1,
+    "q": "20. Why is it necessary to define the fixed byte size of each record when using Random file organisation?",
+    "opts": [
+      "Because random files cannot store strings.",
+      "So the operating system can multiply the record number by the fixed record byte size to calculate the exact byte offset for the SEEK operation.",
+      "Because hard disks can only store 8 bytes per sector.",
+      "So the file can be sent via SMTP without encryption."
+    ],
+    "ans": 1,
+    "exp": "Direct access via <code>SEEK</code> requires fixed-length records so that the exact byte offset from the start of the file can be calculated directly as <code>ByteOffset = RecordAddress * RecordSizeInBytes</code>."
+  },
+  {
+    "sec": 2,
+    "q": "21. A floating-point binary number uses an 8-bit mantissa and a 4-bit exponent, both in two's complement, with the binary point immediately after the sign bit of the mantissa.\nMantissa: 01101000   Exponent: 0010\nWhat is the denary value of this number?",
+    "opts": [
+      "1.625",
+      "3.25",
+      "6.5",
+      "-3.25"
+    ],
+    "ans": 1,
+    "exp": "1. The mantissa <code>0.1101000</code> is positive.<br>2. The exponent <code>0010</code> in 4-bit two's complement is <code>+2</code>.<br>3. Shift the binary point 2 places right: <code>011.01000</code>.<br>4. Convert to denary: <code>2 + 1 + 0.25 = 3.25</code>."
+  },
+  {
+    "sec": 2,
+    "q": "22. Using the same 8-bit mantissa and 4-bit exponent two's complement representation:\nMantissa: 01010000   Exponent: 1110\nWhat is the denary value of this number?",
+    "opts": [
+      "2.5",
+      "0.625",
+      "0.15625 (5/32)",
+      "-0.625"
+    ],
+    "ans": 2,
+    "exp": "1. Mantissa <code>0.1010000</code> = <code>0.5 + 0.125 = 0.625</code> (<code>5/8</code>).<br>2. Exponent <code>1110</code> in 4-bit two's complement is <code>-8 + 4 + 2 = -2</code>.<br>3. Multiply by <code>2^-2</code> (divide by 4): <code>(5/8) / 4 = 5/32 = 0.15625</code> (or shift binary point 2 places left: <code>0.0010100</code> = <code>1/8 + 1/32 = 5/32</code>)."
+  },
+  {
+    "sec": 2,
+    "q": "23. Using an 8-bit mantissa and a 4-bit exponent (both in two's complement):\nMantissa: 10110000   Exponent: 0011\nWhat is the denary value of this negative floating-point number?",
+    "opts": [
+      "-5.0",
+      "-2.5",
+      "-6.5",
+      "-3.0"
+    ],
+    "ans": 0,
+    "exp": "1. Mantissa <code>1.0110000</code> has bit weights: <code>-1 + 1/4 + 1/8 = -1 + 0.375 = -0.625</code> (or take two's complement of <code>1.0110000</code> -> <code>0.1010000 = +0.625</code>, so value is <code>-0.625</code>).<br>2. Exponent <code>0011</code> = <code>+3</code>.<br>3. Multiply: <code>-0.625 * 2^3 = -0.625 * 8 = -5.0</code>."
+  },
+  {
+    "sec": 2,
+    "q": "24. How do you immediately recognise whether a two's complement floating-point binary number is in NORMALISED form?",
+    "opts": [
+      "The mantissa starts with 00 for positive numbers and 11 for negative numbers.",
+      "The first two bits of the mantissa are different: 01 for a positive number, or 10 for a negative number.",
+      "The exponent is always 0000.",
+      "The least significant bit of the mantissa is always 1."
+    ],
+    "ans": 1,
+    "exp": "A normalised two's complement floating-point number always has <b>different first two bits</b> in the mantissa:<br>• Positive normalised numbers begin with <code>0.1...</code> (representing a mantissa in <code>[0.5, 1)</code>).<br>• Negative normalised numbers begin with <code>1.0...</code> (representing a mantissa in <code>[-1, -0.5)</code>)."
+  },
+  {
+    "sec": 2,
+    "q": "25. Which are the two primary reasons why floating-point numbers are stored in normalised form?",
+    "opts": [
+      "To reduce CPU heat and eliminate the need for an exponent.",
+      "To store the maximum possible precision for a given number of mantissa bits, and to ensure a single unique representation for each number.",
+      "To prevent arithmetic overflow when multiplying large integers.",
+      "To allow floating-point numbers to be stored in ASCII text files."
+    ],
+    "ans": 1,
+    "exp": "Cambridge 9618 mark schemes award 2 marks for:<br>1. <b>Maximising precision</b> (accuracy) by eliminating leading redundant 0s (or 1s) so more significant bits fit in the mantissa.<br>2. Providing a <b>unique representation</b> for every number."
+  },
+  {
+    "sec": 2,
+    "q": "26. An unnormalised floating-point number has an 8-bit mantissa and 4-bit exponent (both in two's complement):\nMantissa: 00010110   Exponent: 0101\nWhat is the correct NORMALISED representation of this number?",
+    "opts": [
+      "Mantissa: 01011000   Exponent: 0011",
+      "Mantissa: 01011000   Exponent: 0111",
+      "Mantissa: 10110000   Exponent: 0010",
+      "Mantissa: 01011000   Exponent: 0100"
+    ],
+    "ans": 0,
+    "exp": "To normalise <code>0.0010110</code> so it starts with <code>0.1</code>, we shift the mantissa bits <b>left by 2 places</b> to get <code>0.1011000</code>. To compensate for multiplying the mantissa by <code>2^2</code>, we must <b>subtract 2 from the exponent</b>: <code>5 - 2 = 3</code>, which is <code>0011</code> in binary."
+  },
+  {
+    "sec": 2,
+    "q": "27. Convert the denary value -6.5 into a normalised floating-point binary number with an 8-bit mantissa and 4-bit exponent (both in two's complement).",
+    "opts": [
+      "Mantissa: 10011000   Exponent: 0011",
+      "Mantissa: 10110000   Exponent: 0011",
+      "Mantissa: 11001100   Exponent: 0100",
+      "Mantissa: 01101000   Exponent: 1101"
+    ],
+    "ans": 0,
+    "exp": "1. Write <code>+6.5</code> in fixed-point binary: <code>0110.1</code>.<br>2. Take two's complement to get <code>-6.5</code>: invert <code>0110.1000</code> -> <code>1001.0111</code>, add 1 -> <code>1001.1000</code>.<br>3. Move the binary point 3 places left so it sits after the sign bit (<code>1.0011000</code>): Mantissa = <code>10011000</code>, Exponent = <code>+3 = 0011</code>."
+  },
+  {
+    "sec": 2,
+    "q": "28. In a 16-bit floating-point system, the designer changes the allocation from (10-bit mantissa, 6-bit exponent) to (12-bit mantissa, 4-bit exponent). What is the effect of this change?",
+    "opts": [
+      "Both precision and range increase.",
+      "Precision increases, but the range of numbers that can be represented decreases.",
+      "Range increases, but precision decreases.",
+      "Neither precision nor range changes because total bits remain 16."
+    ],
+    "ans": 1,
+    "exp": "Increasing the number of bits in the <b>mantissa</b> increases <b>precision</b> (accuracy). Decreasing the number of bits in the <b>exponent</b> decreases the <b>range</b> (largest/smallest magnitude) of numbers that can be stored."
+  },
+  {
+    "sec": 2,
+    "q": "29. When does floating-point UNDERFLOW occur?",
+    "opts": [
+      "When a calculation produces a negative number.",
+      "When the result of a calculation is too small (too close to zero) to be represented because the negative exponent requires more bits than available.",
+      "When the result of a calculation is larger than the maximum possible positive number.",
+      "When a stack pointer falls below zero."
+    ],
+    "ans": 1,
+    "exp": "<b>Underflow</b> occurs when a division or multiplication produces a non-zero fraction so tiny (close to 0) that its negative exponent exceeds the minimum representable value in the exponent bits, often causing the system to round the result to 0."
+  },
+  {
+    "sec": 2,
+    "q": "30. Why does the Python expression 0.1 + 0.2 == 0.3 evaluate to False in standard binary floating-point arithmetic?",
+    "opts": [
+      "Because Python uses 4-bit integers for decimal addition.",
+      "Because denary fractions like 0.1 and 0.2 have no exact finite representation in base-2 (binary) fractions, causing recurring binary sequences that must be truncated/rounded to fit the fixed mantissa.",
+      "Because 0.3 causes an arithmetic overflow error.",
+      "Because floating-point numbers are not normalised in Python."
+    ],
+    "ans": 1,
+    "exp": "In binary, only fractions whose denominators are powers of 2 (such as <code>1/2, 1/4, 1/8</code>) terminate cleanly. Denary <code>0.1</code> (<code>1/10</code>) is an infinitely repeating binary fraction (<code>0.0001100110011...</code>), so truncating it to a fixed number of mantissa bits introduces a small <b>rounding error</b>."
+  },
+  {
+    "sec": 3,
+    "q": "31. What is the correct order of the four layers of the TCP/IP protocol stack from highest (closest to the user) to lowest (closest to the physical hardware)?",
+    "opts": [
+      "Application -> Internet -> Transport -> Link",
+      "Application -> Transport -> Internet (Network) -> Link (Network Access)",
+      "Link -> Internet -> Transport -> Application",
+      "Transport -> Application -> Session -> Physical"
+    ],
+    "ans": 1,
+    "exp": "The 4-layer TCP/IP model from top to bottom is:<br>1. <b>Application</b> (HTTP, FTP, SMTP, POP3/IMAP)<br>2. <b>Transport</b> (TCP, UDP)<br>3. <b>Internet / Network</b> (IP)<br>4. <b>Link / Network Access</b> (Ethernet, Wi-Fi, MAC drivers)."
+  },
+  {
+    "sec": 3,
+    "q": "32. Which two responsibilities belong specifically to the Transport layer (TCP) of the TCP/IP suite?",
+    "opts": [
+      "Converting domain names to IP addresses and rendering HTML pages.",
+      "Dividing data from the Application layer into numbered segments/packets, and managing end-to-end flow control and retransmission of lost packets.",
+      "Assigning MAC addresses and converting bits into electrical voltages on copper wire.",
+      "Routing packets across different autonomous networks using routing tables."
+    ],
+    "ans": 1,
+    "exp": "The <b>Transport layer (TCP)</b> establishes end-to-end host communication, breaks application data into numbered segments (adding port numbers and sequence numbers), checks checksums, sends acknowledgements (ACKs), and requests retransmission of lost/corrupted packets. (Routing via IP addresses is the Internet layer's job)."
+  },
+  {
+    "sec": 3,
+    "q": "33. A user accesses their email from a laptop, a smartphone, and a tablet, and wants all read/unread statuses and folders to stay synchronised on the mail server. Which protocol should be used to retrieve emails, and why?",
+    "opts": [
+      "SMTP, because it synchronises inbox folders across multiple devices.",
+      "POP3, because it deletes emails from the server immediately upon download.",
+      "IMAP, because emails remain on the mail server and state changes (read, moved, deleted) are synchronised across all connected client devices.",
+      "FTP, because it transfers email files over port 21."
+    ],
+    "ans": 2,
+    "exp": "<b>IMAP</b> (Internet Message Access Protocol) keeps messages on the server and synchronises folders and read statuses across multiple clients. <b>POP3</b> downloads emails to a single local device (typically removing them from the server). <b>SMTP</b> is strictly for <i>sending/pushing</i> emails."
+  },
+  {
+    "sec": 3,
+    "q": "34. In the BitTorrent peer-to-peer file sharing protocol, what is the role of the 'Tracker'?",
+    "opts": [
+      "It stores the entire movie or software file and sends all pieces directly to every user.",
+      "It is a central server that keeps a record of all peers currently in the swarm, which pieces they have, and shares IP addresses so peers can connect to each other.",
+      "It scans downloaded files for malware and encrypts the hard drive.",
+      "It is a client that downloads pieces without uploading anything back."
+    ],
+    "ans": 1,
+    "exp": "In <b>BitTorrent</b>, the <b>Tracker</b> does not host the actual file content; instead, it coordinates the <b>swarm</b> by tracking connected peers/seeds and helping peers discover which other peers hold the pieces they need."
+  },
+  {
+    "sec": 3,
+    "q": "35. In BitTorrent terminology, what is the difference between a 'Seed' and a 'Leech'?",
+    "opts": [
+      "A Seed has downloaded 100% of the file and continues to upload pieces to other peers, whereas a Leech is a peer that has not yet completed the download (or downloads much more than it uploads).",
+      "A Seed is the server that hosts the torrent descriptor file, whereas a Leech is the router.",
+      "A Seed only downloads data, whereas a Leech only uploads data.",
+      "There is no difference; both terms refer to the tracker."
+    ],
+    "ans": 0,
+    "exp": "A <b>Seed (Seeder)</b> is a peer that possesses the complete file and shares (uploads) pieces to the swarm. A <b>Leech (Leecher)</b> is a peer still downloading the file (or one that negatively impacts swarm health by downloading far more than it uploads)."
+  },
+  {
+    "sec": 3,
+    "q": "36. Which statement accurately describes Circuit Switching?",
+    "opts": [
+      "Data is split into independent packets that take different routes across the network and are reordered at the destination.",
+      "A dedicated physical or logical communication channel is established between sender and receiver for the entire duration of the transmission before any data is sent.",
+      "Each packet header contains a hop limit and sequence number.",
+      "Bandwidth is shared dynamically among all users on every link at all times."
+    ],
+    "ans": 1,
+    "exp": "<b>Circuit switching</b> sets up a dedicated end-to-end path before transmission begins, reserves that bandwidth exclusively for the duration of the call/session, sends data in order along that exact route, and releases the circuit at the end."
+  },
+  {
+    "sec": 3,
+    "q": "37. In Packet Switching, why can packets belonging to the same file arrive out of order at the destination, and how is this resolved?",
+    "opts": [
+      "Because routers randomly delete packets; the user must manually re-type the missing data.",
+      "Because each packet is routed independently based on current network congestion/routing tables; the Transport layer (TCP) at the destination uses the sequence number in each packet header to reassemble them in the correct order.",
+      "Because packets travel faster than light; the Link layer sorts them alphabetically.",
+      "Packet switching guarantees packets always arrive in the exact order they were sent."
+    ],
+    "ans": 1,
+    "exp": "In <b>Packet Switching</b>, routers dynamically forward each packet along the best available route at that millisecond, so packets may take paths of different lengths/speeds. The <b>sequence number</b> in the packet header allows the receiving host to reassemble them in order."
+  },
+  {
+    "sec": 3,
+    "q": "38. What is the purpose of the 'Hop Number' (or Time to Live / TTL) stored in an IP packet header?",
+    "opts": [
+      "It counts how many bytes are in the payload.",
+      "It is decremented by 1 at each router; if it reaches 0, the packet is discarded to prevent undeliverable packets from circulating infinitely in routing loops.",
+      "It encrypts the sender's IP address.",
+      "It tells the receiving web browser which font to use."
+    ],
+    "ans": 1,
+    "exp": "The <b>hop limit / TTL</b> prevents 'zombie' packets caught in routing loops from congesting the network forever. Every router decrements the counter by 1 and drops the packet if the counter hits zero."
+  },
+  {
+    "sec": 3,
+    "q": "39. Which of the following is a major advantage of Packet Switching over Circuit Switching for general Internet data traffic?",
+    "opts": [
+      "Zero latency and guaranteed constant bandwidth without jitter.",
+      "No need to include destination addresses in headers.",
+      "High fault tolerance and efficient bandwidth utilisation: if a router or link fails, packets are automatically rerouted along alternative paths, and multiple users share the same lines.",
+      "Packets never need to be reassembled at the destination."
+    ],
+    "ans": 2,
+    "exp": "<b>Packet switching</b> makes efficient use of network links (no bandwidth sits idle when a user pauses) and is resilient: if a node fails mid-transmission, subsequent packets are dynamically routed around the failure."
+  },
+  {
+    "sec": 3,
+    "q": "40. A telemedicine surgery system requires a real-time, uncompressed high-definition video feed with zero jitter and guaranteed constant bandwidth where data must arrive in exact order without reassembly delay. Which switching method is most appropriate to justify?",
+    "opts": [
+      "Circuit switching, because the dedicated path guarantees constant bandwidth, zero packet-reordering delay, and consistent low latency.",
+      "Packet switching over BitTorrent, because pieces arrive in random order.",
+      "Store-and-forward SMTP switching.",
+      "Best-effort UDP broadcasting over public Wi-Fi."
+    ],
+    "ans": 0,
+    "exp": "When a real-time application requires guaranteed bandwidth, fixed latency, and in-order arrival without reassembly overhead, <b>circuit switching</b> is justified because the entire channel is reserved exclusively for the session."
+  },
+  {
+    "sec": 4,
+    "q": "41. Which row correctly contrasts RISC (Reduced Instruction Set Computer) and CISC (Complex Instruction Set Computer) processor architectures?",
+    "opts": [
+      "RISC: Many complex multi-cycle instructions, few registers | CISC: Simple single-cycle instructions, many registers",
+      "RISC: Simple fixed-length instructions executed in one clock cycle, many general-purpose registers, hardwired control unit | CISC: Complex variable-length instructions taking multiple cycles, fewer registers, microprogrammed control unit",
+      "RISC: Cannot use pipelining | CISC: Designed specifically for easy pipelining",
+      "RISC: Uses no RAM | CISC: Uses only cache memory"
+    ],
+    "ans": 1,
+    "exp": "<b>RISC</b> uses a small set of simple, fixed-length instructions that execute in a single clock cycle, relies on many general-purpose registers, and makes extensive use of pipelining (placing more burden on the compiler). <b>CISC</b> uses complex, variable-length instructions that may take multiple clock cycles."
+  },
+  {
+    "sec": 4,
+    "q": "42. Why is instruction pipelining much easier to implement in a RISC processor than in a CISC processor?",
+    "opts": [
+      "Because RISC processors do not have an Arithmetic Logic Unit (ALU).",
+      "Because RISC instructions have a fixed length and each stage takes a single, uniform clock cycle, allowing Fetch, Decode, Execute, Memory Access, and Write Back of consecutive instructions to overlap smoothly.",
+      "Because RISC processors execute instructions in reverse order.",
+      "Because CISC processors only have one stage in the Fetch-Execute cycle."
+    ],
+    "ans": 1,
+    "exp": "<b>Pipelining</b> overlaps the execution stages (e.g., IF, ID, OF, IE, WB) of multiple instructions. In RISC, fixed-size instructions take the same time per stage, preventing pipeline stalls caused by variable-length multi-cycle CISC instructions."
+  },
+  {
+    "sec": 4,
+    "q": "43. A 5-stage RISC pipeline (Instruction Fetch, Instruction Decode, Operand Fetch, Instruction Execute, Write Back) executes 8 sequential instructions with no hazards or branches. How many clock cycles are required in total, compared to 40 cycles without pipelining?",
+    "opts": [
+      "8 clock cycles",
+      "12 clock cycles",
+      "13 clock cycles",
+      "20 clock cycles"
+    ],
+    "ans": 1,
+    "exp": "In a <code>k</code>-stage pipeline executing <code>n</code> instructions without stalls, total cycles = <code>k + (n - 1)</code>. Here, the first instruction finishes on cycle 5, and the remaining 7 instructions complete one per cycle: <code>5 + (8 - 1) = 12</code> clock cycles."
+  },
+  {
+    "sec": 4,
+    "q": "44. In a pipelined processor, Instruction 1 is ADD R1, R2, R3 (which stores the sum into R1), and the immediately following Instruction 2 is SUB R4, R1, R5 (which needs the new value of R1 before Instruction 1 has reached the Write Back stage). What type of pipeline hazard is this?",
+    "opts": [
+      "A control (branch) hazard",
+      "A data dependency hazard (Read-After-Write)",
+      "A virtual memory page fault",
+      "A floating-point underflow hazard"
+    ],
+    "ans": 1,
+    "exp": "A <b>data dependency (data hazard)</b> occurs when an instruction in the pipeline depends on the result of a previous instruction that is still in the pipeline and has not yet written its result back to the register."
+  },
+  {
+    "sec": 4,
+    "q": "45. What happens to a processor pipeline when a conditional branch instruction (e.g., JPE / Jump if Equal) is taken and the branch prediction was wrong?",
+    "opts": [
+      "The processor permanently shuts down.",
+      "The pipeline must be flushed (discarding the partially processed instructions fetched after the branch), causing a pipeline stall while fetching from the new branch target address.",
+      "The instructions in the pipeline are executed twice.",
+      "The ALU converts the branch into an addition instruction."
+    ],
+    "ans": 1,
+    "exp": "When a branch is taken unexpectedly (control hazard), the instructions already fetched into the pipeline behind the branch are invalid and must be <b>flushed</b> (cleared), wasting clock cycles until the pipeline refills from the target address."
+  },
+  {
+    "sec": 4,
+    "q": "46. How does an interrupt affect a pipelined processor during execution?",
+    "opts": [
+      "Interrupts are ignored by RISC processors.",
+      "Either the instructions currently in the pipeline are discarded (except the one completing) and the return address is saved, or the pipeline is drained before saving register states and jumping to the Interrupt Service Routine (ISR).",
+      "The interrupt deletes the operating system kernel.",
+      "The interrupt is placed at the bottom of the hard disk."
+    ],
+    "ans": 1,
+    "exp": "In a pipelined CPU, handling an interrupt requires safely resolving the multiple partially-executed instructions in flight (either flushing uncompleted stages or draining the pipeline), saving the Program Counter and general-purpose registers to the stack, and loading the ISR address."
+  },
+  {
+    "sec": 4,
+    "q": "47. According to Flynn's Taxonomy of computer architectures, a Graphics Processing Unit (GPU) that applies the exact same brightness-adjustment instruction simultaneously to millions of different pixel values in an image array is an example of:",
+    "opts": [
+      "SISD (Single Instruction, Single Data)",
+      "SIMD (Single Instruction, Multiple Data)",
+      "MISD (Multiple Instruction, Single Data)",
+      "MIMD (Multiple Instruction, Multiple Data)"
+    ],
+    "ans": 1,
+    "exp": "<b>SIMD (Single Instruction, Multiple Data)</b> uses multiple processing elements that all execute the <b>same instruction</b> simultaneously on <b>different data items</b> (such as vector/array processing in GPUs)."
+  },
+  {
+    "sec": 4,
+    "q": "48. A modern multi-core server CPU where 8 independent cores each fetch and execute different program threads operating on different datasets simultaneously is classified under Flynn's Taxonomy as:",
+    "opts": [
+      "SISD",
+      "SIMD",
+      "MISD",
+      "MIMD (Multiple Instruction, Multiple Data)"
+    ],
+    "ans": 3,
+    "exp": "<b>MIMD (Multiple Instruction, Multiple Data)</b> describes multi-core processors and distributed clusters where independent processors execute different instruction streams on different data streams concurrently."
+  },
+  {
+    "sec": 4,
+    "q": "49. Which of the following is a major technical challenge when programming Massively Parallel Computers?",
+    "opts": [
+      "They can only execute one instruction per second.",
+      "Software algorithms must be redesigned to split problems into independent parallel tasks, and communication/synchronisation overhead between thousands of processors over the interconnect can bottleneck performance.",
+      "They do not use binary numbers.",
+      "They cannot connect to a monitor."
+    ],
+    "ans": 1,
+    "exp": "Massively parallel systems require parallelised algorithms, complex message-passing coordination between nodes, and handling sequential dependencies (Amdahl's Law) where processors wait for intermediate results from other processors."
+  },
+  {
+    "sec": 4,
+    "q": "50. Which statement accurately states one benefit and one limitation of running a Guest Operating System inside a Virtual Machine (VM)?",
+    "opts": [
+      "Benefit: Runs faster than native hardware. Limitation: Cannot run legacy software.",
+      "Benefit: Multiple OS environments can run isolated on one physical host (ideal for testing malware or legacy apps safely). Limitation: Performance is slower than bare-metal execution due to the hypervisor/emulation overhead and shared host hardware.",
+      "Benefit: Requires zero RAM. Limitation: Deletes the Host OS on reboot.",
+      "Benefit: Eliminates the need for a CPU. Limitation: Only works without electricity."
+    ],
+    "ans": 1,
+    "exp": "<b>Virtual Machines</b> provide hardware isolation, easy backup/snapshots, and cross-platform compatibility, but suffer from <b>performance overhead</b> (hypervisor translation and sharing CPU/RAM with the host) and cannot directly emulate certain specialised hardware features."
+  },
+  {
+    "sec": 5,
+    "q": "51. A Half Adder circuit takes two binary inputs A and B and produces two outputs: Sum (S) and Carry (C). Which pair of logic gates forms a standard Half Adder?",
+    "opts": [
+      "S = A OR B,  C = A NAND B",
+      "S = A XOR B,  C = A AND B",
+      "S = A AND B,  C = A XOR B",
+      "S = A NOR B,  C = A OR B"
+    ],
+    "ans": 1,
+    "exp": "In a <b>Half Adder</b>:<br>• <code>Sum (S) = A XOR B</code> (1 when inputs differ)<br>• <code>Carry (C) = A AND B</code> (1 only when both A=1 and B=1)."
+  },
+  {
+    "sec": 5,
+    "q": "52. How does a Full Adder differ from a Half Adder, and how can a Full Adder be constructed?",
+    "opts": [
+      "A Full Adder adds floating-point numbers using flip-flops.",
+      "A Full Adder has three inputs (A, B, and Carry-In Cin) and two outputs (Sum and Carry-Out Cout); it can be constructed by connecting two Half Adders and an OR gate.",
+      "A Full Adder has only one input and four outputs.",
+      "A Full Adder uses three NOT gates and a multiplexer."
+    ],
+    "ans": 1,
+    "exp": "A <b>Full Adder</b> includes a third input, <code>Cin</code> (Carry-In from the previous less-significant bit stage), enabling multi-bit binary addition. It is built from <b>two Half Adders</b> and an <b>OR gate</b> for <code>Cout</code>."
+  },
+  {
+    "sec": 5,
+    "q": "53. In aFull Adder, if inputs are A = 1, B = 1, and Cin = 1, what are the outputs Sum (S) and Carry-Out (Cout)?",
+    "opts": [
+      "S = 0, Cout = 1",
+      "S = 1, Cout = 1",
+      "S = 1, Cout = 0",
+      "S = 0, Cout = 0"
+    ],
+    "ans": 1,
+    "exp": "Adding <code>1 + 1 + 1 = 3</code> in denary, which is <code>11</code> in binary. Therefore, <code>Sum (S) = 1</code> and <code>Carry-Out (Cout) = 1</code>."
+  },
+  {
+    "sec": 5,
+    "q": "54. What is the primary purpose of an SR Flip-Flop or JK Flip-Flop in a computer system?",
+    "opts": [
+      "To convert analogue sound waves into digital samples.",
+      "To act as a sequential bistable memory element capable of storing 1 bit of state (0 or 1), used to construct SRAM and CPU registers.",
+      "To perform floating-point division without a clock.",
+      "To route TCP packets across the Internet."
+    ],
+    "ans": 1,
+    "exp": "<b>Flip-flops</b> are sequential logic circuits with feedback (cross-coupled NOR or NAND gates) that have two stable states (bistable), allowing each flip-flop to store <b>1 bit of data</b> in static RAM (SRAM) and CPU registers."
+  },
+  {
+    "sec": 5,
+    "q": "55. Why is a JK Flip-Flop preferred over a basic SR Flip-Flop in synchronous digital circuits?",
+    "opts": [
+      "Because an SR Flip-Flop enters an invalid/indeterminate state when both S = 1 and R = 1, whereas a JK Flip-Flop eliminates this invalid state by toggling the output (Q becomes NOT Q) when J = 1 and K = 1.",
+      "Because a JK Flip-Flop does not use a clock pulse.",
+      "Because an SR Flip-Flop can store 8 bits whereas a JK Flip-Flop stores 64 bits.",
+      "Because a JK Flip-Flop is purely combinational with no feedback."
+    ],
+    "ans": 0,
+    "exp": "In an <b>SR Flip-Flop</b>, setting both <code>S=1</code> and <code>R=1</code> simultaneously attempts to set and reset the latch at the same time, causing an <b>invalid/unstable state</b> (where both <code>Q</code> and <code>NOT Q</code> become equal) and a race condition. In a <b>JK Flip-Flop</b>, <code>J=1, K=1</code> cleanly <b>toggles</b> the stored bit on the clock edge."
+  },
+  {
+    "sec": 5,
+    "q": "56. According to De Morgan's Laws, which Boolean expression is equivalent to NOT(A . B)  [written as (A . B)' oroverline(A . B)]?",
+    "opts": [
+      "A' . B'",
+      "A' + B'",
+      "A + B",
+      "(A + B)'"
+    ],
+    "ans": 1,
+    "exp": "<b>De Morgan's First Law:</b> Break the line (negation bar) and change the sign (AND <code>.</code> becomes OR <code>+</code>): <code>(A . B)' = A' + B'</code>.<br>Similarly, <code>(A + B)' = A' . B'</code>."
+  },
+  {
+    "sec": 5,
+    "q": "57. Simplify the Boolean expression:  X = A . B + A . B'",
+    "opts": [
+      "A",
+      "B",
+      "A + B",
+      "1"
+    ],
+    "ans": 0,
+    "exp": "Factor out <code>A</code> using the Distributive Law: <code>X = A . (B + B')</code>.<br>By the Inverse/Complement Law, <code>B + B' = 1</code>.<br>By the Identity Law, <code>A . 1 = A</code>."
+  },
+  {
+    "sec": 5,
+    "q": "58. Simplify the Boolean expression:  Y = A + A . B   (known as the Absorption Law)",
+    "opts": [
+      "A . B",
+      "A + B",
+      "A",
+      "B"
+    ],
+    "ans": 2,
+    "exp": "By the <b>Absorption Law</b>: <code>A + A . B = A . (1 + B) = A . 1 = A</code>."
+  },
+  {
+    "sec": 5,
+    "q": "59. When labelling the rows or columns of a 4-variable Karnaugh Map (K-Map) for two variables AB, why must the headings be ordered 00, 01, 11, 10 (Gray code) rather than standard binary 00, 01, 10, 11?",
+    "opts": [
+      "To make the K-Map look symmetrical on paper.",
+      "So that only ONE variable changes state between any two adjacent cells (including wrapped edges), allowing the redundant changing variable to be eliminated when grouping adjacent 1s.",
+      "Because binary 10 is larger than 11.",
+      "To prevent De Morgan's Law from applying."
+    ],
+    "ans": 1,
+    "exp": "<b>Gray code ordering</b> (<code>00, 01, 11, 10</code>) ensures that horizontally or vertically adjacent cells differ by <b>only one bit</b>. When two adjacent <code>1</code>s are grouped, the single variable that changes (e.g., <code>B</code> and <code>B'</code>) cancels out."
+  },
+  {
+    "sec": 5,
+    "q": "60. Which of the following is an INVALID grouping of 1s when simplifying a Karnaugh Map?",
+    "opts": [
+      "A horizontal row of 4 cells containing 1s.",
+      "A 2x2 square of 4 cells containing 1s.",
+      "A group of 6 adjacent cells (3x2) or a diagonal pair of cells.",
+      "Wrapping the 4 corner cells of a 4x4 K-Map into a single group of 4."
+    ],
+    "ans": 2,
+    "exp": "In a K-Map, groups must be rectangular/square, cannot be diagonal, and the number of cells in every group must be a <b>power of 2</b> (<code>1, 2, 4, 8, 16</code>). A group of 6 cells or a diagonal pair is invalid."
+  },
+  {
+    "sec": 6,
+    "q": "61. In an Operating System using multi-tasking process management, what are the three primary process states, and what causes a process to transition from 'Running' to 'Blocked'?",
+    "opts": [
+      "States: Start, Middle, End. Transition: The user closes the window.",
+      "States: Running, Ready, Blocked. Transition: The currently executing process requests an I/O operation (such as reading a file from disk) or waits for an external event that cannot complete immediately.",
+      "States: Paged, Segmented, Thrashed. Transition: The timer quantum expires.",
+      "States: Running, Ready, Blocked. Transition: The time slice expires and the scheduler preempts the process."
+    ],
+    "ans": 1,
+    "exp": "The three core process states are <b>Running</b>, <b>Ready</b> (runnable, waiting in queue for CPU), and <b>Blocked</b> (waiting for an I/O event).<br>• <code>Running -> Blocked</code> happens when the process waits for I/O.<br>• <code>Running -> Ready</code> happens when its time slice (quantum) expires in Round Robin."
+  },
+  {
+    "sec": 6,
+    "q": "62. Which CPU scheduling algorithm is pre-emptive and selects the process whose remaining burst time is the shortest, interrupting the currently running process if a newly arrived process has a shorter burst time?",
+    "opts": [
+      "First Come First Served (FCFS)",
+      "Shortest Job First (SJF - non-preemptive)",
+      "Shortest Remaining Time (SRT)",
+      "Round Robin (RR)"
+    ],
+    "ans": 2,
+    "exp": "<b>Shortest Remaining Time (SRT)</b> is the pre-emptive version of Shortest Job First: whenever a new process enters the Ready queue with a burst time shorter than the remaining time of the running process, the OS preempts the current process."
+  },
+  {
+    "sec": 6,
+    "q": "63. In Operating System memory management, what is the fundamental difference between Paging and Segmentation?",
+    "opts": [
+      "Paging divides memory into fixed-size physical blocks (pages/frames), whereas Segmentation divides memory into variable-sized logical blocks corresponding to program modules/data structures.",
+      "Paging uses the hard disk, whereas Segmentation uses CPU registers.",
+      "Segmentation divides memory into fixed-size 4KB blocks, whereas Paging uses variable sizes.",
+      "Paging is only used on 8-bit microcontrollers."
+    ],
+    "ans": 0,
+    "exp": "<b>Paging</b> splits main memory into equal, <b>fixed-size</b> physical frames and programs into equal fixed-size pages. <b>Segmentation</b> splits a program into <b>variable-sized</b> logical segments (e.g., code segment, stack segment, array data)."
+  },
+  {
+    "sec": 6,
+    "q": "64. What is 'Disk Thrashing' in a virtual memory system?",
+    "opts": [
+      "Physically scratching a magnetic hard disk platter with the read/write head.",
+      "A condition where the OS spends more time continuously swapping pages back and forth between RAM and virtual memory (disk) due to frequent page faults than executing actual program instructions.",
+      "Defragmenting an SSD to speed up file access.",
+      "Deleting temporary internet files."
+    ],
+    "ans": 1,
+    "exp": "<b>Disk thrashing</b> occurs when RAM is over-committed and active processes repeatedly trigger <b>page faults</b>, causing continuous high-latency page swapping between RAM and backing store so system performance grinds to a halt."
+  },
+  {
+    "sec": 6,
+    "q": "65. During which stage of compilation are comments and whitespace removed, keywords/identifiers converted into fixed-size tokens, and variable names entered into the Symbol Table?",
+    "opts": [
+      "Syntax Analysis",
+      "Lexical Analysis",
+      "Code Generation",
+      "Code Optimisation"
+    ],
+    "ans": 1,
+    "exp": "<b>Lexical Analysis</b> scans the source code character by character, strips out whitespace and comments, converts lexemes into a stream of <b>tokens</b>, and populates the <b>Symbol Table</b>."
+  },
+  {
+    "sec": 6,
+    "q": "66. During which stage of compilation does the compiler build an Abstract Syntax Tree (parse tree) to check whether the sequence of tokens obeys the grammar rules (such as BNF) of the programming language?",
+    "opts": [
+      "Lexical Analysis",
+      "Syntax Analysis",
+      "Link Loading",
+      "Execution"
+    ],
+    "ans": 1,
+    "exp": "<b>Syntax Analysis</b> (parsing) checks that the token stream conforms to the formal grammar rules of the language, constructs the parse/syntax tree, and reports syntax errors."
+  },
+  {
+    "sec": 6,
+    "q": "67. Consider the following Backus-Naur Form (BNF) grammar rules:\n<digit> ::= 0 | 1 | 2 | 3\n<letter> ::= A | B | C\n<code_id> ::= <letter><digit> | <letter><code_id>\nWhich of the following strings is a VALID <code_id> according to these BNF rules?",
+    "opts": [
+      "3A",
+      "AB2",
+      "A12",
+      "B4"
+    ],
+    "ans": 1,
+    "exp": "The rule <code>&lt;code_id&gt; ::= &lt;letter&gt;&lt;digit&gt; | &lt;letter&gt;&lt;code_id&gt;</code> is recursive on <code>&lt;letter&gt;</code>, meaning it allows one or more letters (from A, B, C) followed by <b>exactly one</b> digit (from 0, 1, 2, 3). Thus <code>AB2</code> is valid (<code>A</code> + <code>B2</code>), whereas <code>A12</code> has two digits and <code>B4</code> uses digit <code>4</code> which is not defined."
+  },
+  {
+    "sec": 6,
+    "q": "68. Convert the following infix algebraic expression into Reverse Polish Notation (RPN):\n(A + B * C) / (D - E)",
+    "opts": [
+      "A B + C * D E - /",
+      "A B C * + D E - /",
+      "A B C + * D E / -",
+      "/ + A * B C - D E"
+    ],
+    "ans": 1,
+    "exp": "Inside the first bracket, multiplication has higher precedence than addition: <code>B * C</code> -> <code>B C *</code>, then add <code>A</code> -> <code>A B C * +</code>.<br>Second bracket: <code>D - E</code> -> <code>D E -</code>.<br>Finally, divide the two results: <code>A B C * + D E - /</code>."
+  },
+  {
+    "sec": 6,
+    "q": "69. Evaluate the following Reverse Polish Notation (RPN) expression using a stack:\n12   4   3   *   -   5   +",
+    "opts": [
+      "32",
+      "5",
+      "11",
+      "-5"
+    ],
+    "ans": 1,
+    "exp": "Step-by-step stack trace:<br>1. Push 12, Push 4, Push 3 -> Stack: <code>[12, 4, 3]</code><br>2. Operator <code>*</code>: pop 3 and 4, compute <code>4 * 3 = 12</code>, push 12 -> Stack: <code>[12, 12]</code><br>3. Operator <code>-</code>: pop 12 and 12, compute <code>12 - 12 = 0</code>, push 0 -> Stack: <code>[0]</code><br>4. Push 5 -> Stack: <code>[0, 5]</code><br>5. Operator <code>+</code>: pop 5 and 0, compute <code>0 + 5 = 5</code>."
+  },
+  {
+    "sec": 6,
+    "q": "70. Why do compilers convert infix mathematical expressions into Reverse Polish Notation (RPN) during translation?",
+    "opts": [
+      "Because RPN expressions require parentheses to show precedence.",
+      "Because RPN is completely unambiguous without brackets, respects operator precedence automatically, and can be evaluated sequentially left-to-right in a single pass using a simple Stack.",
+      "Because humans find RPN easier to read than infix.",
+      "Because RPN compresses variable names into 1 bit."
+    ],
+    "ans": 1,
+    "exp": "<b>RPN</b> eliminates the need for brackets/parentheses and complex precedence look-ahead rules during execution; an RPN expression can be evaluated directly from left to right using a single <b>Stack</b>."
+  },
+  {
+    "sec": 7,
+    "q": "71. Alice wants to send a confidential message to Bob using Asymmetric Encryption so that ONLY Bob can read it. Which key must Alice use to encrypt the message, and which key does Bob use to decrypt it?",
+    "opts": [
+      "Alice encrypts with Alice's Private Key; Bob decrypts with Alice's Public Key.",
+      "Alice encrypts with Bob's Public Key; Bob decrypts with Bob's Private Key.",
+      "Alice encrypts with Bob's Private Key; Bob decrypts with Bob's Public Key.",
+      "Both use the same shared symmetric key without any public key."
+    ],
+    "ans": 1,
+    "exp": "For <b>confidentiality</b> in asymmetric cryptography, the sender encrypts the plaintext using the <b>recipient's Public Key</b> (Bob's Public Key). Only the holder of the matching <b>Private Key</b> (Bob's Private Key) can decrypt the ciphertext."
+  },
+  {
+    "sec": 7,
+    "q": "72. How is a Digital Signature created and verified to guarantee both authenticity (who sent the message) and integrity (that the message was not altered in transit)?",
+    "opts": [
+      "The sender encrypts the entire message with the receiver's public key.",
+      "The sender passes the message through a hashing algorithm to produce a message digest, then encrypts that digest with the SENDER'S Private Key (creating the signature). The receiver decrypts the signature using the SENDER'S Public Key and compares it with a fresh hash of the received message.",
+      "The sender scans their handwritten signature as a JPEG and attaches it to the email.",
+      "The receiver hashes the sender's IP address."
+    ],
+    "ans": 1,
+    "exp": "A <b>Digital Signature</b> is formed by:<br>1. Hashing the message to create a fixed-length <b>message digest</b>.<br>2. Encrypting that digest with the <b>sender's Private Key</b>.<br>3. The recipient decrypts the signature using the <b>sender's Public Key</b> and hashes the received message; if the two hashes match, the message is authentic and unaltered."
+  },
+  {
+    "sec": 7,
+    "q": "73. During an SSL/TLS handshake between a web browser and a web server, why are BOTH asymmetric and symmetric encryption used?",
+    "opts": [
+      "Asymmetric encryption is used for the initial handshake to authenticate the server (via its Digital Certificate) and securely exchange a temporary symmetric session key; Symmetric encryption is then used for the bulk data transfer because it is computationally much faster.",
+      "Symmetric encryption is used first to exchange keys, and asymmetric encryption is used for bulk video streaming.",
+      "Because browsers cannot perform symmetric encryption.",
+      "SSL/TLS only uses hashing and never encrypts data."
+    ],
+    "ans": 0,
+    "exp": "Asymmetric encryption solves the key-exchange problem securely over an untrusted network, while symmetric encryption is orders of magnitude faster for encrypting the subsequent stream of session data."
+  },
+  {
+    "sec": 7,
+    "q": "74. Upon what physical principle does Quantum Cryptography (such as Quantum Key Distribution) rely to detect eavesdropping?",
+    "opts": [
+      "Using 512-bit RSA prime numbers.",
+      "Transmitting encryption keys as polarised photons over fibre-optic cable; by the laws of quantum mechanics, any attempt by an eavesdropper to measure a photon's polarisation alters its quantum state and alerts the communicating parties.",
+      "Sending radio waves through geostationary satellites.",
+      "Compressing packets using Huffman coding."
+    ],
+    "ans": 1,
+    "exp": "<b>Quantum Cryptography</b> encodes key bits in the polarisation states of individual <b>photons</b>. Observing/measuring a photon in transit inevitably disturbs its state, making passive eavesdropping physically detectable."
+  },
+  {
+    "sec": 7,
+    "q": "75. Which of the following is a practical limitation of Quantum Cryptography?",
+    "opts": [
+      "It can be easily cracked by a standard desktop calculator.",
+      "It has a limited transmission distance over dedicated fibre-optic lines (as repeaters/amplifiers would measure and destroy the quantum state), requires expensive specialised hardware, and suffers from photon polarisation errors caused by noise.",
+      "It only works over standard copper telephone wires.",
+      "It cannot generate random keys."
+    ],
+    "ans": 1,
+    "exp": "Quantum key distribution requires dedicated fibre-optic channels, has limited range (typically under a few hundred kilometres without trusted nodes because signal amplifiers corrupt photon polarisation), and requires costly specialist equipment."
+  },
+  {
+    "sec": 7,
+    "q": "76. In Artificial Intelligence pathfinding, how does the A* (A-star) search algorithm improve upon Dijkstra's shortest path algorithm when finding a route to a single destination node?",
+    "opts": [
+      "A* ignores edge weights completely.",
+      "A* combines the actual path cost from the start node g(n) with an admissible heuristic estimate h(n) of the remaining cost to the goal [f(n) = g(n) + h(n)], directing the search toward the destination and exploring fewer unnecessary nodes.",
+      "A* only works on graphs with negative edge weights.",
+      "Dijkstra's algorithm uses heuristics whereas A* does not."
+    ],
+    "ans": 1,
+    "exp": "<b>Dijkstra's algorithm</b> explores outward in all directions based purely on distance from the start node <code>g(n)</code>. <b>A*</b> adds a <b>heuristic function</b> <code>h(n)</code> (estimated distance to the target) so it prioritises paths heading toward the goal."
+  },
+  {
+    "sec": 7,
+    "q": "77. When tracing Dijkstra's or A* algorithm on a weighted graph, why are graphs used as an abstraction of a real-world map?",
+    "opts": [
+      "Nodes (vertices) represent locations/intersections and weighted edges (arcs) represent travel costs (distance, time, or congestion) between connected locations, stripping away irrelevant visual map details.",
+      "Graphs store satellite photographs inside every pixel.",
+      "Graphs only allow binary trees with two children per road.",
+      "Graphs prevent cycles from existing in road networks."
+    ],
+    "ans": 0,
+    "exp": "In AI, a <b>weighted graph</b> abstracts a map into <b>nodes</b> (junctions/states) and <b>weighted edges</b> (costs/distances), enabling mathematical shortest-path algorithms like Dijkstra's and A*."
+  },
+  {
+    "sec": 7,
+    "q": "78. A machine learning model is given 100,000 customer records WITHOUT any pre-assigned labels or target categories, and is tasked with discovering natural groupings (clusters) of customers with similar purchasing behaviour. Which type of machine learning is this?",
+    "opts": [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Reinforcement learning",
+      "Deterministic expert system rules"
+    ],
+    "ans": 1,
+    "exp": "<b>Unsupervised learning</b> trains on <b>unlabelled data</b> to discover hidden patterns, structures, or clusters. <b>Supervised learning</b> trains on labelled input-output pairs. <b>Reinforcement learning</b> learns by trial-and-error via rewards and penalties."
+  },
+  {
+    "sec": 7,
+    "q": "79. What is the role of 'Hidden Layers' in a Deep Learning Artificial Neural Network (ANN)?",
+    "opts": [
+      "They hide the user's password from hackers.",
+      "Located between the input layer and output layer, multiple hidden layers extract increasingly complex hierarchical features and non-linear patterns from the weighted inputs.",
+      "They store the source code of the operating system.",
+      "They convert binary outputs back into analogue voltages."
+    ],
+    "ans": 1,
+    "exp": "In an <b>Artificial Neural Network</b>, nodes in the <b>hidden layers</b> apply weights, biases, and activation functions to extract multi-level features, enabling deep learning networks to model complex non-linear relationships."
+  },
+  {
+    "sec": 7,
+    "q": "80. What happens during 'Back Propagation' when training an Artificial Neural Network?",
+    "opts": [
+      "The input data is deleted from the training set.",
+      "The error (difference between the network's actual output and the expected target output) is calculated and propagated backwards from the output layer through the hidden layers to adjust the synaptic weights and reduce future error.",
+      "Packets are sent back to the sender router.",
+      "Recursive stack frames are popped off the call stack."
+    ],
+    "ans": 1,
+    "exp": "<b>Back propagation of errors</b> compares the actual output with the desired target output, calculates the error gradient, and works backwards through the network to update the <b>weights</b> (and biases) so the model's predictions improve."
+  },
+  {
+    "sec": 8,
+    "q": "81. Which row correctly gives the worst-case Time Complexity in Big O notation for Linear Search, Binary Search, and Insertion Sort on n items?",
+    "opts": [
+      "Linear Search: O(1) | Binary Search: O(n) | Insertion Sort: O(log n)",
+      "Linear Search: O(n) | Binary Search: O(log n) | Insertion Sort: O(n^2)",
+      "Linear Search: O(log n) | Binary Search: O(n^2) | Insertion Sort: O(n)",
+      "Linear Search: O(n^2) | Binary Search: O(log n) | Insertion Sort: O(1)"
+    ],
+    "ans": 1,
+    "exp": "• <b>Linear Search</b> checks up to <code>n</code> items -> <code>O(n)</code>.<br>• <b>Binary Search</b> halves the search space each step -> <code>O(log n)</code>.<br>• <b>Insertion Sort</b> and <b>Bubble Sort</b> have nested loops in the worst case -> <code>O(n^2)</code> (though O(n) in best case when already sorted)."
+  },
+  {
+    "sec": 8,
+    "q": "82. What is the worst-case Space Complexity of a recursive algorithm that makes a chain of n nested recursive calls before reaching its base case?",
+    "opts": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(2^n)"
+    ],
+    "ans": 2,
+    "exp": "Each active recursive call pushes a new stack frame onto the call stack. If the recursion depth reaches <code>n</code> calls simultaneously before unwinding, the auxiliary call-stack memory required is proportional to <code>n</code>, giving <b>O(n) space complexity</b>."
+  },
+  {
+    "sec": 8,
+    "q": "83. In an Insertion Sort algorithm sorting a 0-indexed Python list Data in ascending order, how is each element Data[i] (for i from 1 to len(Data)-1) placed into its correct position?",
+    "opts": [
+      "It is swapped with the last element of the array on every pass.",
+      "It is stored in a temporary variable (ItemToInsert), and all larger elements in the already-sorted left subarray (indices 0 to i-1) are shifted one position to the right until the correct insertion spot is found.",
+      "The array is split into two halves and merged recursively.",
+      "Adjacent elements are swapped from right to left without a temporary variable."
+    ],
+    "ans": 1,
+    "exp": "<b>Insertion Sort</b> maintains a sorted sublist on the left. For each new item, it saves <code>ItemToInsert = Data[i]</code> and shifts any elements in the sorted portion that are greater than <code>ItemToInsert</code> one index to the right before inserting <code>ItemToInsert</code>."
+  },
+  {
+    "sec": 8,
+    "q": "84. A Circular Queue is implemented in a 0-indexed 1D array QueueArray[0:9] (capacity 10) using HeadPointer, TailPointer, and NumberOfItems. When an item is enqueued and TailPointer is currently at index 9, how should TailPointer be updated to wrap around to index 0?",
+    "opts": [
+      "TailPointer = TailPointer - 9",
+      "TailPointer = (TailPointer + 1) % 10   (or IF TailPointer = 9 THEN TailPointer = 0 ELSE TailPointer = TailPointer + 1)",
+      "TailPointer = 99",
+      "HeadPointer = 0"
+    ],
+    "ans": 1,
+    "exp": "In a <b>Circular Queue</b> of size 10 (indices 0 to 9), wrapping the pointer from the end of the array back to index 0 is achieved using modulo arithmetic <code>(TailPointer + 1) % 10</code> or an explicit <code>if/else</code> boundary check."
+  },
+  {
+    "sec": 8,
+    "q": "85. Why is a Circular Queue preferred over a simple Linear Queue when implementing a queue inside a fixed-size static 1D array?",
+    "opts": [
+      "Because a Circular Queue sorts elements automatically.",
+      "Because in a simple Linear Queue, as items are dequeued from the front, the empty array slots before HeadPointer cannot be reused without shifting all remaining elements, whereas a Circular Queue wraps TailPointer around to reuse those vacated slots.",
+      "Because a Circular Queue uses LIFO (Last-In, First-Out) ordering.",
+      "Because a Circular Queue does not require a HeadPointer."
+    ],
+    "ans": 1,
+    "exp": "A <b>Circular Queue</b> reuses the empty spaces left at the beginning of the static array after dequeue operations, avoiding 'false overflow' without having to shift array elements in <code>O(n)</code> time."
+  },
+  {
+    "sec": 8,
+    "q": "86. When implementing an ordered Linked List using a static 1D array of Node objects in Paper 4, what is the purpose of the FreeListPointer (or FreePointer)?",
+    "opts": [
+      "It points to the last node in the ordered data list.",
+      "It points to the first available unused (empty) node in the array so that when a new item is added, the algorithm knows which array index to allocate next.",
+      "It stores the total number of characters in the file.",
+      "It deletes the entire array when set to 0."
+    ],
+    "ans": 1,
+    "exp": "In an array-based <b>Linked List</b> or <b>Binary Tree</b>, unused array slots are chained together into a <b>Free List</b>. <code>FreeListPointer</code> points to the next available empty node; if <code>FreeListPointer == -1</code> (null), the structure is full."
+  },
+  {
+    "sec": 8,
+    "q": "87. A new node at index NewNodeIndex is being inserted into an ordered Linked List right AFTER the node at PreviousIndex. Which pair of pointer assignments must be executed in the exact correct order so the rest of the list is not lost?",
+    "opts": [
+      "1. LinkedList[PreviousIndex].Next = NewNodeIndex\n2. LinkedList[NewNodeIndex].Next = LinkedList[PreviousIndex].Next",
+      "1. LinkedList[NewNodeIndex].Next = LinkedList[PreviousIndex].Next\n2. LinkedList[PreviousIndex].Next = NewNodeIndex",
+      "1. StartPointer = NewNodeIndex\n2. FreeListPointer = -1",
+      "1. LinkedList[NewNodeIndex].Next = -1\n2. LinkedList[PreviousIndex].Next = -1"
+    ],
+    "ans": 1,
+    "exp": "Always connect the <b>new node's next pointer first</b> (<code>LinkedList[NewNodeIndex].Next = LinkedList[PreviousIndex].Next</code>) before overwriting <code>LinkedList[PreviousIndex].Next</code>. If you overwrite <code>PreviousIndex.Next</code> first, you lose the reference to the rest of the linked list!"
+  },
+  {
+    "sec": 8,
+    "q": "88. A Binary Search Tree (BST) is created by inserting the following integers in this exact order:\n50,  30,  70,  20,  40,  60,  80\nIn what order will the integers be output if an IN-ORDER tree traversal (Left -> Root -> Right) is performed?",
+    "opts": [
+      "50, 30, 20, 40, 70, 60, 80",
+      "20, 40, 30, 60, 80, 70, 50",
+      "20, 30, 40, 50, 60, 70, 80",
+      "80, 70, 60, 50, 40, 30, 20"
+    ],
+    "ans": 2,
+    "exp": "An <b>In-Order traversal</b> (Left subtree, then Root node, then Right subtree) of any Binary Search Tree always outputs the elements in <b>ascending sorted order</b>: <code>20, 30, 40, 50, 60, 70, 80</code>.<br>(Note: <code>50, 30, 20, 40, 70, 60, 80</code> is Pre-Order; <code>20, 40, 30, 60, 80, 70, 50</code> is Post-Order)."
+  },
+  {
+    "sec": 8,
+    "q": "89. Examine the following recursive Python function:\ndef Calc(n):\n    if n <= 1:\n        return 2\n    else:\n        return n + Calc(n - 2)\nWhat is returned when Calc(7) is called?",
+    "opts": [
+      "16",
+      "17",
+      "18",
+      "15"
+    ],
+    "ans": 1,
+    "exp": "Trace winding & unwinding:<br>• <code>Calc(7) = 7 + Calc(5)</code><br>• <code>Calc(5) = 5 + Calc(3)</code><br>• <code>Calc(3) = 3 + Calc(1)</code><br>• <code>Calc(1) = 2</code> (base case: <code>n &lt;= 1</code>)<br>Unwinding: <code>2 + 3 = 5</code> -> <code>5 + 5 = 10</code> -> <code>10 + 7 = 17</code>."
+  },
+  {
+    "sec": 8,
+    "q": "90. Which Abstract Data Type (ADT) can be implemented using another ADT, such as implementing a Priority Queue using an ordered Linked List or Binary Tree, or implementing a Stack using a Linked List?",
+    "opts": [
+      "ADTs can never be implemented using other ADTs.",
+      "A Stack, Queue, or Dictionary can be implemented using either static arrays or a Linked List / Binary Tree because an ADT defines logical operations independent of physical implementation.",
+      "Only a Boolean can be implemented using a Stack.",
+      "A Linked List can only be implemented using a text file."
+    ],
+    "ans": 1,
+    "exp": "Syllabus 9618 Section 19.1 explicitly requires understanding how one ADT can be implemented from another (e.g., implementing a Stack or Queue using a Linked List, or a Dictionary using a Binary Tree or Hash Table)."
+  },
+  {
+    "sec": 9,
+    "q": "91. In Low-Level Assembly Language (Section 20.1), what is the difference between Direct Addressing (e.g., LDD 200) and Indirect Addressing (e.g., LDI 200)?",
+    "opts": [
+      "Direct loads the number 200 into ACC; Indirect loads address 200.",
+      "Direct loads the contents of memory address 200 into ACC; Indirect looks inside memory address 200 to find another memory address (a pointer), and loads the contents of THAT second address into ACC.",
+      "Direct adds the Index Register (IX) to 200; Indirect subtracts the Program Counter.",
+      "There is no difference between LDD and LDI."
+    ],
+    "ans": 1,
+    "exp": "• <b>Immediate (Lining/LDM #200):</b> operand <code>200</code> is the actual value.<br>• <b>Direct (LDD 200):</b> operand <code>200</code> is the memory address holding the value.<br>• <b>Indirect (LDI 200):</b> memory address <code>200</code> holds the <i>address</i> of the location where the desired value is stored.<br>• <b>Indexed (LDX 200):</b> adds the Index Register <code>IX</code> to <code>200</code> to form the effective address."
+  },
+  {
+    "sec": 9,
+    "q": "92. Examine the following Declarative Programming (Prolog) knowledge base:\nparent(alex, bella).\nparent(bella, charlie).\nancestor(X, Y) :- parent(X, Y).\nancestor(X, Y) :- parent(X, Z), ancestor(Z, Y).\nIn Prolog terminology, what do 'parent(alex, bella).', 'ancestor(X, Y) :- ...', and the mechanism of trying alternative clauses when a sub-goal fails represent?",
+    "opts": [
+      "Object, Method, and Inheritance",
+      "A Fact, a Rule (where :- means IF and comma means AND), and Backtracking (with Instantiation of variables X, Y, Z)",
+      "A Loop, a Pointer, and Pipelining",
+      "A Table, a Primary Key, and Normalisation"
+    ],
+    "ans": 1,
+    "exp": "In <b>Declarative (Prolog) programming</b>:<br>• Lowercase identifiers (<code>alex</code>, <code>bella</code>) are atoms in <b>Facts</b>.<br>• Uppercase identifiers (<code>X, Y, Z</code>) are variables in <b>Rules</b> (<code>Head :- Body</code>).<br>• Binding a variable to a value is <b>instantiation</b>, and reversing to try another matching fact/rule when a goal fails is <b>backtracking</b>."
+  },
+  {
+    "sec": 9,
+    "q": "93. In Object-Oriented Programming (OOP), what is the exact definition of Encapsulation, and how is it enforced in Python for Paper 4?",
+    "opts": [
+      "Combining attributes (data) and methods (subroutines) together inside a single class while restricting direct external access to attributes by declaring them private (using a double underscore __ prefix in Python) and accessing them only via public getter and setter methods.",
+      "Creating a child class from a parent class using super().",
+      "Writing a function that calls itself.",
+      "Storing all variables as global variables at the top of the Python script."
+    ],
+    "ans": 0,
+    "exp": "<b>Encapsulation</b> bundles data (attributes) and the methods that operate on that data inside a class, and hides internal state by making attributes <b>private</b> (e.g., <code>self.__Health = 100</code> in Python), exposing controlled access through public <b>getters</b> and <b>setters</b>."
+  },
+  {
+    "sec": 9,
+    "q": "94. In Python for Paper 4, a subclass ElectricCar inherits from a parent class Vehicle whose constructor takes Make (string) and MaxSpeed (integer). Which constructor definition for ElectricCar is syntactically correct when adding a private attribute __BatteryCapacity?",
+    "opts": [
+      "class ElectricCar(Vehicle):\n    def __init__(self, Make, MaxSpeed, BatteryCap):\n        super().__init__(Make, MaxSpeed)\n        self.__BatteryCapacity = BatteryCap",
+      "class ElectricCar extends Vehicle:\n    def ElectricCar(Make, MaxSpeed, BatteryCap):\n        Vehicle(Make, MaxSpeed)\n        private BatteryCapacity = BatteryCap",
+      "class ElectricCar(Vehicle):\n    def __init__(Make, MaxSpeed, BatteryCap):\n        super(self, Make, MaxSpeed)\n        BatteryCapacity = BatteryCap",
+      "class Vehicle(ElectricCar):\n    def __init__(self):\n        return True"
+    ],
+    "ans": 0,
+    "exp": "In Python, inheritance is written as <code>class SubClass(ParentClass):</code>, and the parent constructor is called inside <code>__init__</code> via <code>super().__init__(Make, MaxSpeed)</code> (or <code>Vehicle.__init__(self, Make, MaxSpeed)</code>), followed by initialising the subclass's private attribute <code>self.__BatteryCapacity</code>."
+  },
+  {
+    "sec": 9,
+    "q": "95. In Object-Oriented Programming, a parent class Shape defines a method CalculateArea() and subclasses Circle and Rectangle each provide their own overridden implementation of CalculateArea(). What OOP concept is demonstrated when a loop calls Item.CalculateArea() on a list of mixed Shape objects and each object executes its own version?",
+    "opts": [
+      "Containment (Aggregation)",
+      "Polymorphism",
+      "Instantiation",
+      "Serialisation"
+    ],
+    "ans": 1,
+    "exp": "<b>Polymorphism</b> ('many forms') allows a method with the same identifier (e.g., <code>CalculateArea()</code>) to behave differently depending on the specific class/subclass of the object invoking it (method overriding)."
+  },
+  {
+    "sec": 9,
+    "q": "96. What is the difference between Inheritance ('is-a' relationship) and Containment / Aggregation ('has-a' relationship) in OOP?",
+    "opts": [
+      "Inheritance is when one class contains an array of objects of another class; Containment is when a subclass inherits methods.",
+      "Inheritance is when a subclass derives attributes and methods from a base class (e.g., Surgeon IS A Doctor), whereas Containment is when a class contains instances/objects of another class as one of its attributes (e.g., HospitalWard HAS A list of Patient objects).",
+      "Containment only exists in assembly language.",
+      "Inheritance deletes the parent class from memory."
+    ],
+    "ans": 1,
+    "exp": "<b>Inheritance</b> models an <i>is-a</i> hierarchy (<code>class Surgeon(Doctor)</code>). <b>Containment (Aggregation/Composition)</b> models a <i>has-a</i> relationship where an object stores one or more objects of another class inside its attributes (e.g., a <code>Course</code> object containing an array of <code>Lesson</code> objects)."
+  },
+  {
+    "sec": 9,
+    "q": "97. When reading lines from a text file in Python during a Paper 4 exam using Line = File.readline(), why is it critical to apply .strip() (i.e., Line = File.readline().strip()) before comparing strings or storing them in objects?",
+    "opts": [
+      "Because .strip() encrypts the string in SHA-256.",
+      "Because File.readline() retains the trailing newline character ('\\n') at the end of each line, which will cause string equality comparisons (e.g., Line == 'Admin') to fail if not stripped.",
+      "Because Python cannot convert strings to integers without .strip().",
+      "Because .strip() closes the file automatically."
+    ],
+    "ans": 1,
+    "exp": "In Python, <code>readline()</code> includes the trailing <code>\\n</code> character on every line read from a text file. Calling <code>.strip()</code> (or <code>.rstrip('\\n')</code>) removes whitespace and newline characters so string comparisons and object attributes are clean."
+  },
+  {
+    "sec": 9,
+    "q": "98. Why is Exception Handling (try...except in Python) required in Paper 4 when opening external files or converting user input?",
+    "opts": [
+      "To make the program crash faster when a runtime error occurs.",
+      "To trap runtime errors (such as FileNotFoundError / IOError or ValueError) gracefully and execute recovery code or display a user-friendly message without the program terminating unexpectedly.",
+      "To fix syntax errors before the compiler runs.",
+      "To replace all WHILE loops in the program."
+    ],
+    "ans": 1,
+    "exp": "<b>Exception handling</b> catches <b>runtime errors</b> (exceptions like missing files, division by zero, or invalid integer conversion) so the program can handle the fault gracefully instead of crashing."
+  },
+  {
+    "sec": 9,
+    "q": "99. In a Paper 4 Python exam, a global variable RootPointer = -1 is defined at the top of the file, and a procedure AddNode(NewValue) needs to modify RootPointer when inserting the very first node into an empty Binary Tree. What happens if you assign RootPointer = 0 inside AddNode() WITHOUT declaring 'global RootPointer' (and without passing RootPointer as a parameter/return value)?",
+    "opts": [
+      "Python automatically updates the global RootPointer.",
+      "Python creates a new local variable named RootPointer inside AddNode(), leaving the global RootPointer unchanged at -1 (or raises an UnboundLocalError if RootPointer was read before assignment inside the function).",
+      "Python deletes the Binary Tree array.",
+      "The operating system restarts."
+    ],
+    "ans": 1,
+    "exp": "In Python, assigning to a variable inside a function creates a <b>local variable</b> by default unless <code>global VariableName</code> is declared at the top of the function, or (even better in Paper 4) the variable is passed in as a parameter and returned back to the caller."
+  },
+  {
+    "sec": 9,
+    "q": "100. During the Cambridge 9618 Paper 4 Practical Examination (2 hours 30 minutes), how is your work marked by Cambridge examiners?",
+    "opts": [
+      "Examiners remotely log into your computer's hard drive over the Internet.",
+      "Examiners mark ONLY the program code listings and output screenshots that you paste and save inside your official Evidence.doc document (Internet access is strictly prohibited during the exam).",
+      "You only submit handwritten flowcharts on paper.",
+      "Only the final screenshot of Question 3 is marked; code listings carry 0 marks."
+    ],
+    "ans": 1,
+    "exp": "In <b>Paper 4 (Practical)</b>, all marks are awarded based on the source code listings and test output screenshots pasted into your <b>Evidence Document (Evidence.doc)</b>. Even if a subroutine has a minor bug, pasting clean, well-structured code for every part earns substantial partial method marks!"
+  }
+];
+
+let totalCorrect = 0;
+let totalWrong = 0;
+let totalAnswered = 0;
+const secScores = new Array(10).fill(0);
+const secAnswered = new Array(10).fill(0);
+const letters = ["A", "B", "C", "D"];
+
+function initQuiz() {
+  qData.forEach((item, index) => {
+    const secContainer = document.getElementById('sec-container-' + item.sec);
+    const qDiv = document.createElement('div');
+    qDiv.className = 'quiz-q';
+    qDiv.id = 'q-block-' + index;
+
+    const stem = document.createElement('div');
+    stem.className = 'q-stem';
+    stem.textContent = item.q;
+    const statusSpan = document.createElement('span');
+    statusSpan.id = 'q-status-' + index;
+    stem.appendChild(statusSpan);
+    qDiv.appendChild(stem);
+
+    const optsDiv = document.createElement('div');
+    optsDiv.className = 'quiz-opts';
+    optsDiv.id = 'opts-' + index;
+
+    item.opts.forEach((optText, optIndex) => {
+      const btn = document.createElement('button');
+      btn.textContent = letters[optIndex] + '. ' + optText;
+      btn.onclick = () => handleAnswer(index, optIndex, btn, optsDiv);
+      optsDiv.appendChild(btn);
+    });
+    qDiv.appendChild(optsDiv);
+
+    // Spoiler explanation under each question
+    const spoiler = document.createElement('details');
+    spoiler.className = 'spoiler';
+    spoiler.id = 'spoiler-' + index;
+    const summary = document.createElement('summary');
+    summary.innerHTML = '<span>💡 Mark-Scheme Explanation (Question ' + (index + 1) + ')</span>';
+    const body = document.createElement('div');
+    body.className = 'spoiler-body';
+    body.innerHTML = item.exp;
+    spoiler.appendChild(summary);
+    spoiler.appendChild(body);
+    qDiv.appendChild(spoiler);
+
+    secContainer.appendChild(qDiv);
+  });
+
+  renderSummaryTable();
+}
+
+function handleAnswer(qIndex, selectedOpt, btn, optsContainer) {
+  if (optsContainer.classList.contains('answered')) return;
+  optsContainer.classList.add('answered');
+
+  const item = qData[qIndex];
+  const buttons = optsContainer.querySelectorAll('button');
+  buttons[item.ans].classList.add('correct');
+
+  const statusSpan = document.getElementById('q-status-' + qIndex);
+  secAnswered[item.sec]++;
+  totalAnswered++;
+
+  if (selectedOpt === item.ans) {
+    totalCorrect++;
+    secScores[item.sec]++;
+    statusSpan.className = 'status-tag ok';
+    statusSpan.textContent = '✓ Correct';
+  } else {
+    totalWrong++;
+    btn.classList.add('wrong');
+    statusSpan.className = 'status-tag bad';
+    statusSpan.textContent = '✗ Incorrect (Ans: ' + letters[item.ans] + ')';
+  }
+
+  updateCounters();
+}
+
+function updateCounters() {
+  document.getElementById('top-correct').textContent = totalCorrect;
+  document.getElementById('top-wrong').textContent = totalWrong;
+  document.getElementById('top-answered').textContent = totalAnswered;
+  const pct = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0;
+  document.getElementById('top-pct').textContent = pct;
+
+  document.getElementById('final-score').textContent = totalCorrect;
+  document.getElementById('final-answered').textContent = totalAnswered;
+  document.getElementById('final-accuracy').textContent = pct;
+
+  let gradeText = 'In Progress (' + totalAnswered + '/100 answered)';
+  if (totalAnswered > 0) {
+    if (pct >= 90) gradeText = 'A* (90%+)';
+    else if (pct >= 80) gradeText = 'A (80–89%)';
+    else if (pct >= 70) gradeText = 'B (70–79%)';
+    else if (pct >= 60) gradeText = 'C (60–69%)';
+    else if (pct >= 50) gradeText = 'D (50–59%)';
+    else gradeText = 'Priority Foundation Rebuild (<50%)';
+  }
+  document.getElementById('final-grade').textContent = gradeText;
+
+  for (let s = 0; s < 10; s++) {
+    const badge = document.getElementById('sec-badge-' + s);
+    if (badge) {
+      badge.textContent = 'Score: ' + secScores[s] + ' / 10 (' + secAnswered[s] + ' done)';
+    }
+  }
+
+  renderSummaryTable();
+}
+
+function renderSummaryTable() {
+  const tbody = document.getElementById('summary-table-body');
+  tbody.innerHTML = '';
+  sectionMeta.forEach((m, s) => {
+    const tr = document.createElement('tr');
+    let statusHTML = '';
+    if (secAnswered[s] === 0) {
+      statusHTML = '<span class="badge-pending">⏳ Not Started</span>';
+    } else if (secAnswered[s] < 10) {
+      statusHTML = '<span class="badge-pending">⏳ In Progress (' + secAnswered[s] + '/10)</span>';
+    } else if (secScores[s] >= 8) {
+      statusHTML = '<span class="badge-mastered">✅ Mastered (Ready for Past Papers)</span>';
+    } else if (secScores[s] >= 5) {
+      statusHTML = '<span class="badge-review">⚠️ Consolidation Needed</span>';
+    } else {
+      statusHTML = '<span class="badge-gap">🚨 High-Priority Gap (Full Teaching Required)</span>';
+    }
+
+    tr.innerHTML = '<td><b>Module ' + (s + 1) + '</b><br><code>' + m.code + '</code></td>' +
+                   '<td>' + m.name + '</td>' +
+                   '<td><b>' + secScores[s] + ' / 10</b></td>' +
+                   '<td>' + statusHTML + '</td>';
+    tbody.appendChild(tr);
+  });
+}
+
+function toggleAllSpoilers(openState) {
+  document.querySelectorAll('details.spoiler').forEach(d => {
+    d.open = openState;
+  });
+}
+
+initQuiz();
+</script>
+
+<!-- SCRIPT: turns <script type="text/x-c"> into code windows, numbers topics, builds the grid. Do not modify. -->
+<script>
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+document.querySelectorAll('script[type="text/x-c"]').forEach(s=>{
+ const w=document.createElement('div');w.className='win-c';
+ w.innerHTML='<div class="hd"><span>'+s.dataset.f+'</span><button>Copy</button></div><pre><code>'+esc(s.textContent.replace(/^\n/,''))+'</code></pre>';
+ w.querySelector('button').onclick=e=>{navigator.clipboard&&navigator.clipboard.writeText(s.textContent.replace(/^\n/,''));e.target.textContent='Done';setTimeout(()=>e.target.textContent='Copy',1200)};
+ s.replaceWith(w)});
+const g=document.getElementById('grid');
+document.querySelectorAll('.wp').forEach((s,i)=>{s.id='t'+(i+1);const n=document.createElement('span');n.className='num';n.textContent=i+1;s.prepend(n);
+ const a=document.createElement('a');a.href='#t'+(i+1);a.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b>'+s.dataset.t;g.appendChild(a)});
+</script></body></html>
