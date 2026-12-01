@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<!-- Original topic-aligned practice test for Cambridge 9618/32, May/June 2026 -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9618/32 May/June 2026 · Paper 3 Mock Test (Kirill)</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;1,500&family=Karla:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17223B;--soft:#4B5670;--paper:#F3F1E7;--card:#fff;--amber:#B8791C;--deep:#8F5D12;--wash:#F1E1BE;--rule:#D8D1BC;--green:#3F7A56;--gw:#E1EEE6;--red:#9C3B2E;--rw:#F5E1DC;--sh:0 1px 2px rgba(23,34,59,.06),0 6px 20px rgba(23,34,59,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper) radial-gradient(circle at 1px 1px,rgba(23,34,59,.05) 1px,transparent 0) 0 0/22px 22px;color:var(--ink);font:16.5px/1.7 'Karla',sans-serif}
+h1,h2,h3{font-family:'Newsreader',serif;margin:0;line-height:1.2}p{margin:0 0 .9rem}
+.top{position:sticky;top:0;z-index:10;background:rgba(243,241,231,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--rule);padding:.55rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.top-title{font:italic 600 1rem 'Newsreader',serif}.score-pill{display:flex;align-items:center;gap:.8rem;font:.78rem 'JetBrains Mono',monospace;background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:.3rem .85rem;box-shadow:0 1px 3px rgba(23,34,59,.05)}
+.score-pill strong{color:var(--green);font-size:.88rem}.score-pill .sep{color:var(--rule)}
+.wrap{max-width:900px;margin:0 auto;padding:0 1.5rem 5rem}.hero{padding:2.5rem 0 1.5rem;text-align:center}.hero h1{font-size:2.6rem;font-style:italic;font-weight:500}.hero p{color:var(--soft)}
+.stamp{width:104px;height:104px;margin:0 auto 1.2rem;border:2px dashed var(--amber);border-radius:50%;display:grid;place-items:center;transform:rotate(-5deg);color:var(--deep);font:600 .72rem/1.3 'JetBrains Mono',monospace;text-align:center}
+.obj{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:1.2rem 1.4rem;margin:1rem 0;box-shadow:var(--sh)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin:1.5rem 0 2.2rem}.grid a{padding:.5rem;text-align:center;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--rule);border-radius:6px;font-size:.78rem;font-weight:700;line-height:1.25}
+.grid a:hover{border-color:var(--amber)}.grid b{display:block;color:var(--deep);font:.68rem 'JetBrains Mono',monospace}
+.trail{position:relative;padding-left:2.6rem}.trail:before{content:"";position:absolute;left:1.05rem;top:.4rem;bottom:.4rem;width:2px;background:repeating-linear-gradient(var(--rule) 0 6px,transparent 6px 11px)}
+.wp{position:relative;margin-bottom:3.2rem}.num{position:absolute;left:-2.6rem;top:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:600 .85rem 'JetBrains Mono',monospace}
+.wp h2{font-size:1.65rem;margin-bottom:.3rem}.sub{color:var(--soft);font-style:italic}
+.note{border:1px solid var(--rule);border-radius:6px;padding:.8rem 1rem;margin:1rem 0;font-size:.94rem}.note b{display:block;font:600 .68rem 'JetBrains Mono',monospace;margin-bottom:.2rem}.tip{background:var(--wash);border-color:#e2c98a}.tip b{color:var(--deep)}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.9rem}th,td{padding:.5rem .6rem;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}th{color:var(--soft);font:600 .68rem 'JetBrains Mono',monospace}
+code{background:#e9e5da;padding:.1rem .3rem;border-radius:3px;font:.85em 'JetBrains Mono',monospace}.task{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--amber);border-radius:6px;padding:1rem 1.2rem;margin:1.1rem 0;box-shadow:0 1px 3px rgba(23,34,59,.04)}
+.marks-tag{float:right;font:600 .78rem 'JetBrains Mono',monospace;color:var(--deep);background:var(--wash);border:1px solid #e2c98a;border-radius:4px;padding:.1rem .45rem;margin-left:.6rem}
+.ans-box{width:100%;min-height:82px;margin:.6rem 0 .8rem;padding:.65rem .8rem;border:1px solid var(--rule);border-radius:6px;background:#fcfbf7;font:15px/1.55 'Karla',sans-serif;color:var(--ink);resize:vertical}
+.ans-box.mono{font:.84rem/1.55 'JetBrains Mono',monospace;min-height:120px}.ans-box:focus,.ans-input:focus,.table-input:focus{outline:none;border-color:var(--amber);background:#fff}
+.ans-input{padding:.3rem .45rem;border:1px solid var(--rule);border-radius:4px;background:#fcfbf7;font:.9rem 'JetBrains Mono',monospace;color:var(--ink)}
+.word-bank{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;margin:.8rem 0 1rem;padding:.7rem;background:#faf8f2;border:1px solid var(--rule);border-radius:6px;text-align:center;font:.86rem 'JetBrains Mono',monospace}.word-bank span{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:.25rem .4rem}
+.blank-select{font:.92rem 'Karla',sans-serif;font-weight:700;padding:.2rem .45rem;border:1px solid var(--amber);border-radius:4px;background:var(--wash);color:var(--ink);cursor:pointer}.blank-select.ok{background:var(--gw);border-color:var(--green);color:var(--green)}.blank-select.bad{background:var(--rw);border-color:var(--red);color:var(--red)}
+.btn-action{padding:.4rem .85rem;border:1px solid var(--amber);border-radius:6px;background:var(--wash);color:var(--deep);font:600 .8rem 'JetBrains Mono',monospace;cursor:pointer;margin:.4rem .4rem .4rem 0}.btn-action:hover{background:var(--amber);color:#fff}
+.math-expr{font:600 1.05rem 'JetBrains Mono',monospace;background:#faf8f2;border:1px solid var(--rule);padding:.55rem .9rem;border-radius:6px;display:inline-block;margin:.4rem 0}
+.kmap{width:auto;border:1px solid var(--ink);margin:.7rem 0}.kmap th,.kmap td{border:1px solid var(--ink);text-align:center;width:48px;height:38px;padding:.2rem;font:600 .9rem 'JetBrains Mono',monospace}.kmap th{background:#efeadd;color:var(--ink)}
+details.spoiler{background:#faf8f2;border:1px solid var(--rule);border-radius:6px;padding:.55rem .9rem;margin-top:.75rem}details.spoiler summary{font:600 .82rem 'JetBrains Mono',monospace;color:var(--deep);cursor:pointer;list-style:none;display:flex;align-items:center;gap:.45rem}details.spoiler summary::-webkit-details-marker{display:none}details.spoiler summary::before{content:"▸";display:inline-block;transition:transform .15s}details.spoiler[open] summary::before{transform:rotate(90deg)}
+details.spoiler .ms-body{margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--rule);font-size:.93rem}details.spoiler .ms-body ul{margin:.3rem 0 .6rem;padding-left:1.3rem}
+.guidance{font-size:.84rem;color:var(--soft);background:var(--wash);padding:.4rem .65rem;border-radius:4px;margin-top:.5rem}
+.mark-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-top:.75rem;padding:.55rem .8rem;background:var(--gw);border:1px solid #b9d8c5;border-radius:6px}.mark-bar .m-label{font:600 .76rem 'JetBrains Mono',monospace;color:var(--green)}
+.mark-checks{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}.mark-checks label{display:inline-flex;align-items:center;gap:.3rem;font:.78rem 'JetBrains Mono',monospace;background:#fff;border:1px solid #b9d8c5;padding:.2rem .5rem;border-radius:4px;cursor:pointer;user-select:none}.mark-checks input{accent-color:var(--green);width:15px;height:15px;cursor:pointer;margin:0}.mark-checks label.checked{background:var(--green);color:#fff;border-color:var(--green)}
+.summary-card{background:var(--card);border:2px dashed var(--amber);border-radius:10px;padding:1.5rem;text-align:center;margin-top:2rem;box-shadow:var(--sh)}.summary-big{font:600 2rem 'JetBrains Mono',monospace;color:var(--ink);margin:.5rem 0}
+.table-input{width:100%;border:1px solid var(--rule);border-radius:3px;padding:.25rem .4rem;font:.84rem 'JetBrains Mono',monospace;background:#fcfbf7}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.word-bank{grid-template-columns:repeat(2,1fr)}.top{position:static}.hero h1{font-size:2rem}.trail{padding-left:2.1rem}.num{left:-2.1rem;width:1.8rem;height:1.8rem}}
+</style>
+</head>
+<body>
+<div class="top">
+  <span class="top-title">9618/32 · </span>
+  <div class="score-pill"><span>Marks: <strong id="top-marks">0</strong> / 75</span><span class="sep">|</span><span>Full-Credit Tasks: <strong id="top-tasks">0</strong> / 26</span><span class="sep">|</span><span id="top-pct">0%</span></div>
+</div>
+<main class="wrap">
+<header class="hero">
+  <div class="stamp">9618/32<br>M/J 2026<br>75 MARKS</div>
+  <h1>Paper 3 Advanced Theory</h1>
+  <p>Cambridge International AS &amp; A Level Computer Science · Mock test for Kirill (1 hour 30 minutes)</p>
+</header>
+<section class="obj">
+  <h2>Instructions &amp; How to Use This Test</h2>
+  <ul>
+    <li>Answer all 11 questions. Calculators must not be used.</li>
+    <li>This is an original practice set covering the same broad syllabus areas as the 9618/32 paper.</li>
+    <li>After attempting each part, open its <b>Model Answer &amp; Mark Scheme</b> and tick the marks you earned to update the score.</li>
+  </ul>
+</section>
+<div class="grid" id="grid"></div>
+<div class="trail">
+
+<section class="wp" data-t="Q1 · Data Types">
+<h2>Question 1 — Enumerated Data Types</h2><p class="sub">Total for Question 1: 5 marks</p>
+<div class="task" data-q="1a" data-max="2"><span class="marks-tag">[2]</span>
+  <p><b>1 (a)</b> A wildlife centre needs a fixed set of animal enclosures. Write pseudocode to declare the non-composite type <code>Enclosure</code> containing: <code>Arctic, Desert, Forest, Grassland, Wetland</code>.</p>
+  <textarea class="ans-box mono" placeholder=" = ..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>Correct declaration form: <code>TYPE Enclosure =</code></li><li>Correct ordered values in brackets: <code>(Arctic, Desert, Forest, Grassland, Wetland)</code></li></ul>
+    <p>Example: <code>TYPE Enclosure = (Arctic, Desert, Forest, Grassland, Wetland)</code></p>
+    <div class="guidance">Do not put quotation marks around the values; keep the listed order.</div>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 2):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="1b" data-max="1"><span class="marks-tag">[1]</span>
+  <p><b>1 (b)</b> Name the kind of non-composite type declared in part (a).</p><textarea class="ans-box" style="min-height:56px" placeholder="Your answer..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body"><p><b>Answer:</b> Enumerated type.</p></div></details>
+  <div class="mark-bar"><span class="m-label">Awarded Marks (Max 1):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="1c" data-max="2"><span class="marks-tag">[2]</span>
+  <p><b>1 (c)</b> State two properties of a list used to store values from an enumerated type.</p><textarea class="ans-box" placeholder="Give two distinct properties..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>The set of values is fixed when the type is defined / all possible values are known.</li><li>Values have an ordinal order / are ordered.</li><li>Values are unique / cannot be duplicated.</li><li>The list has a fixed length.</li></ul><p>One mark for each valid property, maximum two.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 2):</span><div class="mark-checks"></div></div>
+</div>
+</section>
+
+<section class="wp" data-t="Q2 · TCP/IP">
+<h2>Question 2 — TCP/IP Layers</h2><p class="sub">Total for Question 2: 4 marks</p>
+<div class="task" data-q="2" data-max="4"><span class="marks-tag">[4]</span>
+  <p><b>2</b> Complete the paragraph using the most suitable words. Some words will not be used.</p>
+  <div class="word-bank"><span>four</span><span>packets</span><span>Link</span><span>connects</span><span>seven</span><span>records</span><span>Application</span><span>compiles</span></div>
+  <p style="line-height:2.4">The TCP/IP suite is organised into
+    <select class="blank-select" data-ans="four"><option value="">select</option><option>four</option><option>packets</option><option>Link</option><option>connects</option><option>seven</option><option>records</option><option>Application</option><option>compiles</option></select>
+    layers. Data is divided into
+    <select class="blank-select" data-ans="packets"><option value="">select</option><option>four</option><option>packets</option><option>Link</option><option>connects</option><option>seven</option><option>records</option><option>Application</option><option>compiles</option></select>
+    for transmission. At the bottom of the stack is the
+    <select class="blank-select" data-ans="Link"><option value="">select</option><option>four</option><option>packets</option><option>Link</option><option>connects</option><option>seven</option><option>records</option><option>Application</option><option>compiles</option></select>
+    layer, which
+    <select class="blank-select" data-ans="connects"><option value="">select</option><option>four</option><option>packets</option><option>Link</option><option>connects</option><option>seven</option><option>records</option><option>Application</option><option>compiles</option></select>
+    devices on the network.
+  </p>
+  <button type="button" class="btn-action" onclick="checkQ2()">Check blanks</button><button type="button" class="btn-action" onclick="resetQ2()">Reset blanks</button>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <p>Correct words in order: <b>four · packets · Link · connects</b>. Award one mark per correct blank.</p>
+    <p>The TCP/IP suite uses four layers; data is transmitted in packets; the Link layer connects devices at the local network level.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 4):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q3 · Floating Point">
+<h2>Question 3 — Floating-Point Representation</h2><p class="sub">Total for Question 3: 5 marks</p>
+<div class="note tip"><b>SYSTEM SPECIFICATION</b>Use an 8-bit two's-complement mantissa with the binary point immediately after its sign bit, and a 4-bit two's-complement exponent.</div>
+<div class="task" data-q="3a" data-max="3"><span class="marks-tag">[3]</span>
+  <p><b>3 (a)</b> Convert the following normalised floating-point value to denary. Show how you interpret both fields.</p>
+  <div class="math-expr">Mantissa: 1 0110000 &nbsp; Exponent: 0010</div>
+  <textarea class="ans-box mono" placeholder="Show the exponent, mantissa value, and final calculation..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>Exponent <code>0010</code> is <code>+2</code>.</li><li>Mantissa <code>1.0110000</code> in two's complement is <code>-1 + 1/4 + 1/8 = -0.625</code>.</li><li>Apply the exponent: <code>-0.625 × 2² = -2.5</code>.</li></ul><p>One mark for each correct stage/result.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 3):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="3b" data-max="2"><span class="marks-tag">[2]</span>
+  <p><b>3 (b)</b> Describe one situation that can cause underflow in floating-point arithmetic and state its consequence.</p><textarea class="ans-box" placeholder="Explain cause and consequence..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>A calculation produces a non-zero result whose magnitude is smaller than the system can represent (for example, repeated multiplication by a small fraction).</li><li>The exponent would need to be more negative than the available exponent range; the value may be rounded to zero or represented inaccurately.</li></ul>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 2):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q4 · Sequential Files">
+<h2>Question 4 — Sequential File Organisation</h2><p class="sub">Total for Question 4: 6 marks</p>
+<div class="task" data-q="4a" data-max="1"><span class="marks-tag">[1]</span>
+  <p><b>4 (a)</b> Give one suitable application of sequential file organisation.</p><textarea class="ans-box" style="min-height:56px" placeholder="Your example..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body"><p>Examples include processing a batch of payroll records, keeping a sequential log, or producing bills in an ordered batch.</p></div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 1):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="4b" data-max="2"><span class="marks-tag">[2]</span>
+  <p><b>4 (b)</b> Describe how records are arranged in a sequential file.</p><textarea class="ans-box" placeholder="Your description..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body"><ul><li>Records are stored one after another in a defined sequence.</li><li>The sequence is usually determined by a key field or other specified ordering.</li></ul><p>Sequential order is distinct from chronological serial organisation.</p></div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 2):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="4c" data-max="3"><span class="marks-tag">[3]</span>
+  <p><b>4 (c)</b> Outline how sequential access can locate a record by its key.</p><textarea class="ans-box" placeholder="Describe the search process..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>Start at the beginning of the file and read records in sequence.</li><li>Compare each record's key with the required key.</li><li>Stop when the matching record is found; alternatively stop when the ordered key has passed the target or the file ends.</li></ul>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 3):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q5 · Virtual Machines">
+<h2>Question 5 — Virtual Machines</h2><p class="sub">Total for Question 5: 4 marks</p>
+<div class="task" data-q="5" data-max="4"><span class="marks-tag">[4]</span>
+  <p><b>5</b> Explain what a virtual machine is and how it runs on a physical computer.</p><textarea class="ans-box" placeholder="Describe the virtual environment and its relationship to the host..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>A VM is a software-created computer environment rather than a separate physical computer.</li><li>It presents virtual hardware / a separate environment on which a guest operating system and applications can run.</li><li>The host computer supplies physical resources such as processor time, memory and storage.</li><li>A hypervisor or VM software creates/manages the VM and allocates those resources; multiple VMs can share one host.</li></ul><p>One mark per valid point, maximum four. Benefits alone do not define a VM.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 4):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q6 · RPN & Stack">
+<h2>Question 6 — Reverse Polish Notation</h2><p class="sub">Total for Question 6: 9 marks</p>
+<div class="task" data-q="6a" data-max="2"><span class="marks-tag">[2]</span>
+  <p><b>6 (a)</b> Convert the infix expression to RPN:</p><div class="math-expr">14 + ((12 − 8) ÷ (5 + 3))</div><input class="ans-input" style="width:100%" placeholder="RPN expression...">
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body"><p><code>14 12 8 − 5 3 + ÷ +</code></p><p>One mark for the correctly ordered inner operations and one for the full expression.</p></div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 2):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="6b" data-max="3"><span class="marks-tag">[3]</span>
+  <p><b>6 (b)</b> Write this RPN expression in infix form:</p><div class="math-expr">9 4 + 12 3 − − 6 2 × ÷</div><input class="ans-input" style="width:100%" placeholder="Infix expression...">
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <p><code>((9 + 4) − (12 − 3)) ÷ (6 × 2)</code></p><ul><li>Correct first grouped addition.</li><li>Correct subtraction grouping/order.</li><li>Correct full numerator and denominator with division.</li></ul>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 3):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="6c" data-max="4"><span class="marks-tag">[4]</span>
+  <p><b>6 (c)</b> Trace the stack while evaluating this expression. Write the stack contents after each token.</p><div class="math-expr">9 &nbsp; 4 &nbsp; + &nbsp; 3 &nbsp; ×</div>
+  <table><thead><tr><th>Token</th><th>Stack after processing token (bottom to top)</th></tr></thead><tbody>
+    <tr><td>9</td><td><input class="table-input"></td></tr><tr><td>4</td><td><input class="table-input"></td></tr><tr><td>+</td><td><input class="table-input"></td></tr><tr><td>3</td><td><input class="table-input"></td></tr><tr><td>×</td><td><input class="table-input"></td></tr></tbody></table>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <table><thead><tr><th>Token</th><th>Stack after token</th></tr></thead><tbody><tr><td>9</td><td>9</td></tr><tr><td>4</td><td>9, 4</td></tr><tr><td>+</td><td>13</td></tr><tr><td>3</td><td>13, 3</td></tr><tr><td>×</td><td>39</td></tr></tbody></table>
+    <p>Up to four marks for the intermediate and final stack states (operators are removed, and their result is pushed).</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 4):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q7 · Boolean Logic">
+<h2>Question 7 — Karnaugh Maps &amp; Boolean Algebra</h2><p class="sub">Total for Question 7: 8 marks</p>
+<div class="task" data-q="7ai" data-max="2"><span class="marks-tag">[2]</span>
+  <p><b>7 (a) (i)</b> Complete a K-map for the output shown in the truth table. Use Gray-code column order <code>AB = 00, 01, 11, 10</code> and row order <code>CD = 00, 01, 11, 10</code>.</p>
+  <table><thead><tr><th>A</th><th>B</th><th>C</th><th>D</th><th>F</th></tr></thead><tbody>
+    <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+    <tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+    <tr><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+  </tbody></table>
+  <textarea class="ans-box mono" style="min-height:66px" placeholder="Enter the K-map values row by row..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <table class="kmap"><thead><tr><th>CD \ AB</th><th>00</th><th>01</th><th>11</th><th>10</th></tr></thead><tbody><tr><th>00</th><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><th>01</th><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><th>11</th><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><th>10</th><td>0</td><td>0</td><td>1</td><td>1</td></tr></tbody></table>
+    <p>Two marks if all entries are correct; one mark if there is only one incorrect entry.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 2):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="7aii" data-max="2"><span class="marks-tag">[2]</span>
+  <p><b>7 (a) (ii)</b> Describe optimal loops on the K-map to produce a sum-of-products.</p><textarea class="ans-box" placeholder="Identify groups by row and column..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body"><ul><li>Group the four 1s with <code>CD = 11</code> and <code>AB = 11/10</code> (the block across columns 11 and 10, rows 11 and 10), giving <code>A.C</code>.</li><li>Group the four 1s where <code>B = 1</code> and <code>D = 1</code> (rows 01/11 and columns 01/11), giving <code>B.D</code>.</li></ul><p>One mark per valid loop; overlapping groups are allowed.</p></div></details>
+  <div class="mark-bar"><span class="m-label">Awarded Marks (Max 2):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="7aiii" data-max="1"><span class="marks-tag">[1]</span>
+  <p><b>7 (a) (iii)</b> Write the resulting simplified sum-of-products.</p><input class="ans-input" style="width:100%" placeholder="Boolean expression...">
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body"><p><code>A.C + B.D</code> (terms may be in either order; dots may be omitted).</p></div></details>
+  <div class="mark-bar"><span class="m-label">Awarded Marks (Max 1):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="7b" data-max="3"><span class="marks-tag">[3]</span>
+  <p><b>7 (b)</b> Simplify the expression using De Morgan's laws and Boolean algebra. Show your steps.</p>
+  <div class="math-expr">Y = NOT(A AND B) OR NOT(A AND B AND C)</div><textarea class="ans-box mono" placeholder="Show each stage..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ol><li>Apply De Morgan: <code>Y = (NOT A OR NOT B) OR (NOT A OR NOT B OR NOT C)</code>.</li><li>Remove repeated terms / use absorption: <code>Y = NOT A OR NOT B OR NOT C</code>.</li><li>Correct simplified result: <code>Y = NOT(A AND B AND C)</code> or its equivalent expanded form.</li></ol><p>One mark for the correct result and up to two for valid working.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 3):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q8 · Cryptography">
+<h2>Question 8 — Cryptography</h2><p class="sub">Total for Question 8: 7 marks</p>
+<div class="task" data-q="8a" data-max="3"><span class="marks-tag">[3]</span>
+  <p><b>8 (a)</b> Describe differences between symmetric-key and asymmetric-key encryption.</p><textarea class="ans-box" placeholder="Compare the keys, their use, or a practical implication..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>Symmetric encryption uses one shared secret key; asymmetric encryption uses a mathematically linked public/private pair.</li><li>With symmetric encryption, the same key encrypts and decrypts; with asymmetric encryption, one key encrypts and the other decrypts.</li><li>Sharing a symmetric key securely is a distribution challenge; public keys can be shared openly, while the private key is kept secret.</li><li>Asymmetric methods can support sender verification/signatures; they are generally slower or require longer keys for comparable security.</li></ul><p>One mark per distinct comparison, with both methods made clear.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 3):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="8b" data-max="4"><span class="marks-tag">[4]</span>
+  <p><b>8 (b)</b> A research team wants to send a message whose source and integrity can be checked by all team members. Outline how a digital signature can be used.</p><textarea class="ans-box" placeholder="Give the steps in the correct order..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ol><li>The sender creates a public/private key pair and makes the public key available to recipients.</li><li>The sender computes a hash/digest of the message.</li><li>The sender encrypts the digest with their private key and sends the message with the signature.</li><li>Recipients use the sender's public key to recover the signed digest, hash the received message themselves, and compare the two; a match supports authenticity and integrity.</li></ol><p>One mark per correct stage; sequence matters.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 4):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q9 · AI & Search">
+<h2>Question 9 — Machine Learning &amp; Graph Search</h2><p class="sub">Total for Question 9: 9 marks</p>
+<div class="task" data-q="9a" data-max="1"><span class="marks-tag">[1]</span>
+  <p><b>9 (a)</b> Name the AI approach that commonly builds models from multiple connected artificial-neuron layers.</p><input class="ans-input" style="width:100%" placeholder="Your answer...">
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body"><p><b>Deep learning.</b></p></div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 1):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="9bi" data-max="3"><span class="marks-tag">[3]</span>
+  <p><b>9 (b) (i)</b> Compare how A* and Dijkstra's algorithms choose which part of a graph to explore next.</p><textarea class="ans-box" placeholder="Compare their priorities and the paths they seek..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>A* uses the cost so far together with a heuristic estimate towards a goal to guide exploration.</li><li>A* can focus on a route to a specified destination and may leave some nodes unexplored.</li><li>Dijkstra's algorithm expands by known distance from the start to determine shortest paths to all reachable nodes; A*'s result depends on a suitable heuristic.</li></ul><p>One mark per distinct, accurate comparison.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 3):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="9bii" data-max="5"><span class="marks-tag">[5]</span>
+  <p><b>9 (b) (ii)</b> Use Dijkstra's algorithm to find the shortest distance from <b>Home</b> to each node. Show enough working to demonstrate updates and visited nodes.</p>
+  <div class="note"><b>UNDIRECTED GRAPH — EDGE LENGTHS</b>
+    <p>Home–A: 4; Home–B: 7; A–C: 3; A–D: 8; B–C: 2; B–E: 5; C–D: 4; C–F: 9; D–E: 1; E–F: 3.</p>
+  </div>
+  <textarea class="ans-box" placeholder="Record tentative distances, chosen nodes, and route calculations..."></textarea>
+  <table><thead><tr><th>Node</th><th>Shortest distance from Home</th></tr></thead><tbody><tr><td>A</td><td><input class="table-input"></td></tr><tr><td>B</td><td><input class="table-input"></td></tr><tr><td>C</td><td><input class="table-input"></td></tr><tr><td>D</td><td><input class="table-input"></td></tr><tr><td>E</td><td><input class="table-input"></td></tr><tr><td>F</td><td><input class="table-input"></td></tr></tbody></table>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <p><b>Distances:</b> A = 4, B = 7, C = 7, D = 11, E = 12, F = 15.</p>
+    <p>Example route calculations: C is 4 + 3 = 7 (also 7 + 2 = 9); D is 7 + 4 = 11; E is min(7 + 5, 11 + 1) = 12; F is 12 + 3 = 15.</p>
+    <ul><li>Up to three marks for initial distances, updates/visited order, and valid route calculations.</li><li>Two marks for all six final distances; one for four or five correct distances.</li></ul>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 5):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q10 · Searching & Files">
+<h2>Question 10 — Search Efficiency &amp; Random Files</h2><p class="sub">Total for Question 10: 9 marks</p>
+<div class="task" data-q="10a" data-max="3"><span class="marks-tag">[3]</span>
+  <p><b>10 (a)</b> Explain how the time efficiency of linear and binary search changes as the list grows. Include worst-case Big O notation.</p><textarea class="ans-box" placeholder="Compare both algorithms and their growth rates..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <ul><li>Linear search time grows linearly with the number of items; worst case <code>O(n)</code>.</li><li>Binary search time grows logarithmically as the number of sorted items grows; worst case <code>O(log n)</code>.</li><li>Binary search repeatedly halves the remaining search area and requires the data to be ordered.</li></ul>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 3):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="10b" data-max="6"><span class="marks-tag">[6]</span>
+  <p><b>10 (b)</b> A random-access file <code>StockLevels.dat</code> stores one numeric stock quantity at each record position. Complete a function that receives a record position, reads that quantity, and returns <code>"Reorder"</code> when it is below 6, or <code>"Sufficient"</code> otherwise.</p>
+  <textarea class="ans-box mono" style="min-height:210px">FUNCTION StockStatus( ______________________________
+
+    DECLARE Quantity : INTEGER
+    DECLARE Response : STRING
+
+    ______________________________
+    ______________________________
+    ______________________________
+    ______________________________
+    ______________________________
+    ______________________________
+
+ENDFUNCTION</textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <script type="text/x-code">FUNCTION StockStatus(Position : INTEGER) RETURNS STRING
+    DECLARE Quantity : INTEGER
+    DECLARE Response : STRING
+    OPENFILE "StockLevels.dat" FOR RANDOM
+    SEEK "StockLevels.dat", Position
+    GETRECORD "StockLevels.dat", Quantity
+    IF Quantity < 6 THEN
+        Response <- "Reorder"
+    ELSE
+        Response <- "Sufficient"
+    ENDIF
+    CLOSEFILE "StockLevels.dat"
+    RETURN Response
+ENDFUNCTION</script>
+    <ul><li>Valid function header and parameter/return type.</li><li>Open the named file for random access.</li><li>Seek to the supplied position, using the same parameter.</li><li>Read the record into <code>Quantity</code>.</li><li>Correct conditional threshold and response values.</li><li>Close the file before returning the response.</li></ul>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 6):</span><div class="mark-checks"></div></div>
+</div></section>
+
+<section class="wp" data-t="Q11 · OOP">
+<h2>Question 11 — Object-Oriented Programming</h2><p class="sub">Total for Question 11: 9 marks</p>
+<div class="task" data-q="11a" data-max="5"><span class="marks-tag">[5]</span>
+  <p><b>11 (a)</b> Write pseudocode to define a <code>Sensor</code> class with private <code>Label : STRING</code> and <code>Reading : REAL</code> attributes, and a public constructor that receives initial values for both.</p><textarea class="ans-box mono" placeholder="Write the class declaration..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <script type="text/x-code">CLASS Sensor
+    PRIVATE Label : STRING
+    PRIVATE Reading : REAL
+
+    PUBLIC PROCEDURE NEW(NewLabel : STRING, NewReading : REAL)
+        Label <- NewLabel
+        Reading <- NewReading
+    ENDPROCEDURE
+ENDCLASS</script>
+    <ul><li>Correct class declaration and end.</li><li>Both private attributes with correct names and types.</li><li>Public constructor begins and ends correctly.</li><li>Two correctly typed constructor parameters (names differ from attribute names).</li><li>Parameters are assigned to their matching attributes.</li></ul>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 5):</span><div class="mark-checks"></div></div>
+</div>
+<div class="task" data-q="11b" data-max="4"><span class="marks-tag">[4]</span>
+  <p><b>11 (b)</b> Supply the missing OOP terms and concise descriptions.</p>
+  <table><thead><tr><th>Description</th><th>Term</th></tr></thead><tbody><tr><td>A method that changes a private attribute.</td><td><input class="table-input"></td></tr><tr><td>A particular occurrence of a class during program execution.</td><td><input class="table-input"></td></tr></tbody></table>
+  <p>Define <b>aggregation</b> and <b>inheritance</b>:</p><textarea class="ans-box" placeholder="Write one accurate description for each term..."></textarea>
+  <details class="spoiler"><summary>Show Model Answer &amp; Mark Scheme</summary><div class="ms-body">
+    <table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>Setter</td><td>Method used to change a value in an object's attribute.</td></tr><tr><td>Instance / object</td><td>A concrete occurrence of a class.</td></tr><tr><td>Aggregation</td><td>A whole-part / has-a relationship in which one object or class contains or uses another.</td></tr><tr><td>Inheritance</td><td>A derived class obtains attributes and/or methods from a base class; an is-a relationship.</td></tr></tbody></table>
+    <p>One mark for each correct term or description.</p>
+  </div></details><div class="mark-bar"><span class="m-label">Awarded Marks (Max 4):</span><div class="mark-checks"></div></div>
+</div></section>
+
+</div>
+<section class="summary-card">
+  <h2 style="font-style:italic">Test Score Summary</h2>
+  <div class="summary-big"><span id="sum-marks">0</span> / 75 Marks (<span id="sum-pct">0%</span>)</div>
+  <p style="color:var(--soft)">Full-credit sub-questions: <b id="sum-tasks">0</b> / 26</p>
+  <button type="button" class="btn-action" onclick="resetAllMarks()">Reset All Checkboxes</button>
+</section>
+</main>
+<script>
+const escapeHtml = text => text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+document.querySelectorAll('script[type="text/x-code"]').forEach(source => {
+  const windowEl = document.createElement('div');
+  windowEl.className = 'win-c';
+  windowEl.style.cssText = 'overflow:hidden;margin:1rem 0;border-radius:10px;background:#1e1e1e;box-shadow:var(--sh)';
+  windowEl.innerHTML = '<div style="padding:.45rem .75rem;background:#252526;color:#ccc;font:.72rem JetBrains Mono,monospace">Model pseudocode</div><pre style="margin:0;padding:1rem 1.1rem;overflow-x:auto;background:#111417;color:#9fe0b4;font:.78rem/1.6 JetBrains Mono,monospace"><code>' + escapeHtml(source.textContent) + '</code></pre>';
+  source.replaceWith(windowEl);
+});
+const sections = [...document.querySelectorAll('.wp')];
+const grid = document.getElementById('grid');
+sections.forEach((section,index) => {
+  section.id = 'q' + (index + 1);
+  const number = document.createElement('span');
+  number.className = 'num';
+  number.textContent = index + 1;
+  section.prepend(number);
+  const link = document.createElement('a');
+  link.href = '#' + section.id;
+  link.innerHTML = '<b>' + String(index + 1).padStart(2,'0') + '</b>' + section.dataset.t;
+  grid.appendChild(link);
+});
+const taskEls = [...document.querySelectorAll('.task[data-max]')];
+taskEls.forEach(task => {
+  const max = Number(task.dataset.max);
+  const container = task.querySelector('.mark-checks');
+  if (!container) return;
+  for (let mark = 1; mark <= max; mark++) {
+    const label = document.createElement('label');
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.addEventListener('change', () => {
+      label.classList.toggle('checked', checkbox.checked);
+      updateScore();
+    });
+    label.append(checkbox, document.createTextNode(max === 1 ? 'Correct (+1)' : 'Mark ' + mark));
+    container.appendChild(label);
+  }
+});
+function updateScore() {
+  let marks = 0;
+  let fullTasks = 0;
+  taskEls.forEach(task => {
+    const maximum = Number(task.dataset.max);
+    const earned = task.querySelectorAll('.mark-checks input:checked').length;
+    marks += earned;
+    if (earned === maximum) fullTasks++;
+  });
+  const percentage = Math.round(marks / 75 * 100) + '%';
+  document.getElementById('top-marks').textContent = marks;
+  document.getElementById('top-tasks').textContent = fullTasks;
+  document.getElementById('top-pct').textContent = percentage;
+  document.getElementById('sum-marks').textContent = marks;
+  document.getElementById('sum-tasks').textContent = fullTasks;
+  document.getElementById('sum-pct').textContent = percentage;
+}
+function checkQ2() {
+  const task = document.querySelector('.task[data-q="2"]');
+  const selects = [...task.querySelectorAll('.blank-select')];
+  const checks = [...task.querySelectorAll('.mark-checks input')];
+  const correct = selects.reduce((count, select) => {
+    const isCorrect = select.value === select.dataset.ans;
+    select.classList.toggle('ok', isCorrect);
+    select.classList.toggle('bad', !isCorrect);
+    return count + Number(isCorrect);
+  }, 0);
+  checks.forEach((checkbox,index) => {
+    checkbox.checked = index < correct;
+    checkbox.parentElement.classList.toggle('checked', checkbox.checked);
+  });
+  updateScore();
+}
+function resetQ2() {
+  const task = document.querySelector('.task[data-q="2"]');
+  task.querySelectorAll('.blank-select').forEach(select => {
+    select.value = '';
+    select.classList.remove('ok','bad');
+  });
+  task.querySelectorAll('.mark-checks input').forEach(checkbox => {
+    checkbox.checked = false;
+    checkbox.parentElement.classList.remove('checked');
+  });
+  updateScore();
+}
+function resetAllMarks() {
+  document.querySelectorAll('.mark-checks input').forEach(checkbox => {
+    checkbox.checked = false;
+    checkbox.parentElement.classList.remove('checked');
+  });
+  updateScore();
+}
+</script>
+</body>
+</html>
